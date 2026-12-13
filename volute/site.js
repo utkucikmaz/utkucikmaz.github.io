@@ -4,7 +4,7 @@ const APP_STORE_URL = "https://apps.apple.com/app/id6846443739";
 // -------------------------------------------------
 
 (function () {
-  const langs = ["tr", "en", "de"];
+  const langs = ["tr", "en", "de", "ja", "fr"];
   let saved = null;
   try { saved = localStorage.getItem("spiral.lang"); } catch (e) {}
   const nav = (navigator.language || "en").slice(0, 2).toLowerCase();

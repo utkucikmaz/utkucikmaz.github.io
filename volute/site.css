@@ -3,8 +3,8 @@
   --acc:#D95E50; --coral:#FF6A5A;
   --past:linear-gradient(90deg,#D678AA,#EC8C70); --future:linear-gradient(90deg,#60C8E8,#7696F6);
   --serif:"New York","Iowan Old Style",Georgia,serif;
-  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,system-ui,sans-serif;
-  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Inter,system-ui,sans-serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Inter,"Hiragino Sans","Noto Sans JP","Noto Sans CJK JP",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -110,7 +110,9 @@ details.faq div{padding:0 0 16px;color:#C8CCD6}
 .contact a.mail{display:inline-block;margin-top:8px;font:600 20px var(--display);color:var(--coral);text-decoration:none}
 
 [data-l]{display:none}
-html[lang=tr] [data-l=tr],html[lang=en] [data-l=en],html[lang=de] [data-l=de]{display:revert}
+html[lang=tr] [data-l=tr],html[lang=en] [data-l=en],html[lang=de] [data-l=de],html[lang=ja] [data-l=ja],html[lang=fr] [data-l=fr]{display:revert}
+html[lang=ja]{word-break:normal;line-break:strict}
+html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] .big{letter-spacing:0}
 
 @media (max-width:860px){
   .hero .wrap,.principle{grid-template-columns:1fr;gap:34px}
