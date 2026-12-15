@@ -20,12 +20,17 @@ nav.top{position:sticky;top:0;z-index:10;backdrop-filter:saturate(1.4) blur(18px
 nav.top .wrap{display:flex;align-items:center;gap:20px;height:60px}
 .brand{display:flex;align-items:center;gap:10px;font:600 18px var(--display);text-decoration:none}
 .brand img{width:30px;height:30px;border-radius:8px}
-nav.top .links{margin-left:auto;display:flex;gap:22px;font-size:15px;color:var(--mut)}
+nav.top .links{margin-inline-start:auto;display:flex;gap:22px;font-size:15px;color:var(--mut)}
 nav.top .links a{text-decoration:none}
 nav.top .links a:hover{color:var(--fg)}
 .lang{display:flex;gap:2px;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:99px;padding:3px}
 .lang button{all:unset;cursor:pointer;font:600 12px var(--sans);letter-spacing:.04em;padding:5px 10px;border-radius:99px;color:var(--mut)}
 .lang button[aria-pressed=true]{background:rgba(255,255,255,.14);color:var(--fg)}
+.langs{margin-inline-start:auto;display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:99px;padding:0 14px;font-size:14px}
+nav.top .links+.langs{margin-inline-start:0}
+.langs select{appearance:none;background:none;border:0;color:var(--fg);font:600 14px var(--sans);min-height:44px;max-width:38vw;cursor:pointer}
+.langs option{color:#111;background:#fff}
+.langs:focus-within{outline:2px solid var(--fg);outline-offset:2px}
 
 /* hero */
 .hero{position:relative;overflow:hidden;padding:72px 0 40px}
@@ -86,23 +91,23 @@ h1 em{font-style:normal;background:linear-gradient(90deg,#EC8C70,#D678AA 40%,#76
 
 footer{border-top:1px solid var(--line);padding:36px 0 60px;color:var(--mut);font-size:14px}
 footer .wrap{display:flex;gap:22px;flex-wrap:wrap;align-items:center}
-footer .sp{margin-left:auto}
+footer .sp{margin-inline-start:auto}
 
 /* document pages (privacy, support) */
-.doc{padding:60px 0 90px}
+.doc{padding-block:60px 90px}
 .doc h1{font-size:clamp(38px,5vw,56px);margin:8px 0 10px}
 .doc .meta{color:var(--mut);font-size:15px;margin-bottom:34px}
 .doc h2{font:650 24px/1.25 var(--display);letter-spacing:-.015em;margin:44px 0 10px}
 .doc h3{font:600 18px var(--display);margin:26px 0 6px}
 .doc p,.doc li{color:#C8CCD6}
-.doc ul{padding-left:20px}
+.doc ul{padding-inline-start:20px}
 .doc li{margin:6px 0}
 .doc .summary{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:20px;padding:22px 26px}
 .doc .summary p{margin:0}
 .doc code{font:14px ui-monospace,SFMono-Regular,Menlo,monospace;background:rgba(255,255,255,.07);padding:2px 6px;border-radius:6px}
 details.faq{border-bottom:1px solid var(--line);padding:6px 0}
-details.faq summary{cursor:pointer;list-style:none;font:600 18px/1.4 var(--display);padding:14px 30px 14px 0;position:relative}
-details.faq summary::after{content:"+";position:absolute;right:4px;top:10px;font-size:24px;color:var(--mut);transition:transform .2s}
+details.faq summary{cursor:pointer;list-style:none;font:600 18px/1.4 var(--display);padding-block:14px;padding-inline:0 30px;position:relative}
+details.faq summary::after{content:"+";position:absolute;inset-inline-end:4px;top:10px;font-size:24px;color:var(--mut);transition:transform .2s}
 details.faq[open] summary::after{transform:rotate(45deg)}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq div{padding:0 0 16px;color:#C8CCD6}
@@ -110,7 +115,7 @@ details.faq div{padding:0 0 16px;color:#C8CCD6}
 .contact a.mail{display:inline-block;margin-top:8px;font:600 20px var(--display);color:var(--coral);text-decoration:none}
 
 [data-l]{display:none}
-html[lang=tr] [data-l=tr],html[lang=en] [data-l=en],html[lang=de] [data-l=de],html[lang=ja] [data-l=ja],html[lang=fr] [data-l=fr]{display:revert}
+html[lang=en] [data-l=en],html[lang=tr] [data-l=tr],html[lang=de] [data-l=de],html[lang=ja] [data-l=ja],html[lang=fr] [data-l=fr],html[lang=ar] [data-l=ar],html[lang=ca] [data-l=ca],html[lang=da] [data-l=da],html[lang=es] [data-l=es],html[lang=he] [data-l=he],html[lang=id] [data-l=id],html[lang=it] [data-l=it],html[lang=ko] [data-l=ko],html[lang=nb] [data-l=nb],html[lang=nl] [data-l=nl],html[lang=pl] [data-l=pl],html[lang=pt] [data-l=pt],html[lang=ru] [data-l=ru],html[lang=sv] [data-l=sv],html[lang=th] [data-l=th],html[lang=zh-Hans] [data-l=zh-Hans],html[lang=zh-Hant] [data-l=zh-Hant]{display:revert}
 html[lang=ja]{word-break:normal;line-break:strict}
 html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] .big{letter-spacing:0}
 
@@ -119,6 +124,9 @@ html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] .big{letter-spacing:0}
   .principle:nth-of-type(even) .art{order:0}
   .grid{grid-template-columns:1fr 1fr}
   nav.top .links{display:none}
+  nav.top .links+.langs{margin-inline-start:auto}
   .hero{padding-top:40px}
 }
 @media (max-width:560px){.grid{grid-template-columns:1fr}.lede{font-size:19px}}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=he] h1,html[lang=he] h2,html[lang=th] h1,html[lang=th] h2,html[lang=ko] h1,html[lang=ko] h2,html[lang|=zh] h1,html[lang|=zh] h2{letter-spacing:0;line-height:1.35}
+html[lang=ko]{word-break:keep-all}

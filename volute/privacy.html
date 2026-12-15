@@ -9,6 +9,23 @@
 <meta name="title-de" content="Volute — Datenschutzerklärung">
 <meta name="title-ja" content="Volute — プライバシーポリシー">
 <meta name="title-fr" content="Volute — Politique de confidentialité">
+<meta name="title-ar" content="Volute — سياسة الخصوصية">
+<meta name="title-ca" content="Volute — Política de privacitat">
+<meta name="title-da" content="Volute — Privatlivspolitik">
+<meta name="title-es" content="Volute — Política de privacidad">
+<meta name="title-he" content="Volute — מדיניות פרטיות">
+<meta name="title-id" content="Volute — Kebijakan Privasi">
+<meta name="title-it" content="Volute — Informativa sulla privacy">
+<meta name="title-ko" content="Volute — 개인정보 처리방침">
+<meta name="title-nb" content="Volute — Personvernerklæring">
+<meta name="title-nl" content="Volute — Privacybeleid">
+<meta name="title-pl" content="Volute — Polityka prywatności">
+<meta name="title-pt" content="Volute — Política de Privacidade">
+<meta name="title-ru" content="Volute — Политика конфиденциальности">
+<meta name="title-sv" content="Volute — Integritetspolicy">
+<meta name="title-th" content="Volute — นโยบายความเป็นส่วนตัว">
+<meta name="title-zh-Hans" content="Volute — 隐私政策">
+<meta name="title-zh-Hant" content="Volute — 隱私權政策">
 <meta name="theme-color" content="#0E1118">
 <link rel="icon" href="img/icon.png">
 <link rel="stylesheet" href="site.css">
@@ -16,14 +33,13 @@
 <body>
 <nav class="top"><div class="wrap">
   <a class="brand" href="./"><img src="img/icon.png" alt="">Volute</a>
-  <div class="links"><a href="support.html"><span data-l="tr">Destek</span><span data-l="en">Support</span><span data-l="de">Hilfe</span><span data-l="ja">サポート</span><span data-l="fr">Assistance</span></a></div>
-  <div class="lang" role="group" aria-label="Language"><button data-set="tr">TR</button><button data-set="en">EN</button><button data-set="de">DE</button><button data-set="ja">JA</button><button data-set="fr">FR</button></div>
+  <div class="links"><a href="support.html"><span data-l="en" lang="en">Support</span><span data-l="tr" lang="tr">Destek</span><span data-l="de" lang="de">Hilfe</span><span data-l="ja" lang="ja">サポート</span><span data-l="fr" lang="fr">Assistance</span><span data-l="ar" lang="ar">الدعم</span><span data-l="ca" lang="ca">Assistència</span><span data-l="da" lang="da">Support</span><span data-l="es" lang="es">Ayuda</span><span data-l="he" lang="he">תמיכה</span><span data-l="id" lang="id">Dukungan</span><span data-l="it" lang="it">Assistenza</span><span data-l="ko" lang="ko">지원</span><span data-l="nb" lang="nb">Støtte</span><span data-l="nl" lang="nl">Ondersteuning</span><span data-l="pl" lang="pl">Pomoc</span><span data-l="pt" lang="pt">Suporte</span><span data-l="ru" lang="ru">Поддержка</span><span data-l="sv" lang="sv">Support</span><span data-l="th" lang="th">ความช่วยเหลือ</span><span data-l="zh-Hans" lang="zh-Hans">支持</span><span data-l="zh-Hant" lang="zh-Hant">支援</span></a></div>
+  <label class="langs"><span aria-hidden="true">🌐</span><select aria-label="Language"><option value="id" lang="id">Bahasa Indonesia</option><option value="ca" lang="ca">Català</option><option value="da" lang="da">Dansk</option><option value="de" lang="de">Deutsch</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option><option value="nl" lang="nl">Nederlands</option><option value="nb" lang="nb">Norsk bokmål</option><option value="pl" lang="pl">Polski</option><option value="pt" lang="pt">Português</option><option value="sv" lang="sv">Svenska</option><option value="tr" lang="tr">Türkçe</option><option value="ru" lang="ru">Русский</option><option value="he" lang="he">עברית</option><option value="ar" lang="ar">العربية</option><option value="th" lang="th">ไทย</option><option value="ja" lang="ja">日本語</option><option value="zh-Hans" lang="zh-Hans">简体中文</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="ko" lang="ko">한국어</option></select></label>
 </div></nav>
 
 <main class="wrap narrow doc">
 
-<!-- ============================ ENGLISH ============================ -->
-<article data-l="en">
+<article data-l="en" lang="en">
   <div class="eyebrow">Volute: Time Spiral</div>
   <h1>Privacy Policy</h1>
   <div class="meta">Effective 15 December 2026</div>
@@ -47,17 +63,21 @@
     <li><b>Apple Health:</b> read only, sleep and workouts (with their energy and distance), to draw them on the spiral. Volute never writes to Health, never sends Health data anywhere, does not sync it to iCloud, keeps it out of device backups and of the backup and export files you create, and never uses it for advertising or marketing.</li>
     <li><b>Location (while using the app):</b> to calculate day and night, sunrise and sunset, and the weather for where you are. Used when you ask for it, not in the background.</li>
     <li><b>Photos:</b> to show the photos of a day you are looking at. Photos are read on your device and never uploaded.</li>
+    <li><b>Notifications:</b> for reminders and the day's plan. They are scheduled on your device; no server sends them.</li>
   </ul>
 
   <h2>Weather</h2>
   <p>Weather comes from Apple Weather (WeatherKit), which receives your location to answer the request; Apple's privacy policy applies. If Apple Weather is unavailable, Volute asks <a href="https://open-meteo.com/">Open-Meteo</a> instead, which receives only coordinates rounded to about 1 km, and no identifier. The weather is also requested for the place of an event you are editing and of your events in the next five days, if they are far from you, rounded in the same way and without saying what the event is. With the weather switched off, nothing is requested.</p>
+
+  <h2>Maps, calendar links and support</h2>
+  <p>Place search and travel time come from Apple Maps, which receives the text you type, or the start and destination; Apple's privacy policy applies. If you subscribe to a calendar link, Volute downloads it directly from that address. If you choose to support Volute, Apple's App Store handles the payment; we never see your payment details.</p>
 
   <h2>Google Calendar (optional)</h2>
   <p>If you connect Google Calendar, you sign in with Google directly. Volute receives an access token, keeps it in the iOS Keychain on your device, and exchanges calendar data directly between your device and Google. No copy goes to us. You can disconnect in Volute's settings, or revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
   <p>Volute's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google data is used only to show and edit your calendar in the app; it is not transferred to anyone, not used for advertising, and not read by humans.</p>
 
   <h2>Crash and diagnostic reports</h2>
-  <p>iOS may hand crash and hang reports to the app (Apple MetricKit). Volute keeps them on your device, in Settings › Diagnostics. They are sent to us only if you choose to share them yourself.</p>
+  <p>iOS may hand crash and hang reports to the app (Apple MetricKit). Volute keeps them on your device, in Settings › Privacy. They are sent to us only if you choose to share them yourself.</p>
 
   <h2>What we don't do</h2>
   <ul>
@@ -76,8 +96,7 @@
   <p>If this policy changes, the new version will be published on this page with a new date.</p>
 </article>
 
-<!-- ============================ TÜRKÇE ============================ -->
-<article data-l="tr">
+<article data-l="tr" lang="tr">
   <div class="eyebrow">Volute: Zaman Spirali</div>
   <h1>Gizlilik Politikası</h1>
   <div class="meta">Yürürlük tarihi: 15 Aralık 2026</div>
@@ -101,17 +120,21 @@
     <li><b>Apple Sağlık:</b> yalnızca okuma; uyku ve antrenmanlar (enerji ve mesafeleriyle), spiralde çizmek için. Volute Sağlık'a hiçbir şey yazmaz, Sağlık verilerini hiçbir yere göndermez, iCloud'a eşitlemez, cihaz yedeklerine ve oluşturduğun yedek ve dışa aktarma dosyalarına katmaz, reklam ya da pazarlama için de kullanmaz.</li>
     <li><b>Konum (uygulama kullanılırken):</b> bulunduğun yere göre gece ve gündüzü, gün doğumu ve batımını ve hava durumunu hesaplamak için. Sen istediğinde kullanılır, arka planda değil.</li>
     <li><b>Fotoğraflar:</b> baktığın günün fotoğraflarını göstermek için. Cihazında okunur, hiçbir yere yüklenmez.</li>
+    <li><b>Bildirimler:</b> hatırlatıcılar ve günün planı için. Cihazında kurulur; hiçbir sunucu göndermez.</li>
   </ul>
 
   <h2>Hava durumu</h2>
   <p>Hava durumu Apple Hava Durumu'ndan (WeatherKit) gelir; isteği yanıtlamak için konumunu alır ve Apple'ın gizlilik politikası geçerlidir. Apple Hava Durumu yanıt veremezse Volute <a href="https://open-meteo.com/">Open-Meteo</a>'ya sorar; Open-Meteo yalnızca yaklaşık 1 km'ye yuvarlanmış koordinatları alır, hiçbir kimlik bilgisi almaz. Düzenlediğin etkinliğin ve önümüzdeki beş gündeki etkinliklerinin yeri sana uzaksa, o yerler için de hava durumu sorulur; koordinatlar aynı şekilde yuvarlanır ve etkinliğin ne olduğu iletilmez. Hava durumu kapalıysa hiçbir şey sorulmaz.</p>
+
+  <h2>Haritalar, takvim bağlantıları ve destek</h2>
+  <p>Yer arama ve yol süresi Apple Haritalar'dan gelir; yazdığın metni ya da başlangıç ve varış noktasını alır ve Apple'ın gizlilik politikası geçerlidir. Bir takvim bağlantısına abone olursan Volute onu doğrudan o adresten indirir. Volute'yi desteklemeyi seçersen ödemeyi Apple'ın App Store'u yürütür; ödeme bilgilerini hiç görmeyiz.</p>
 
   <h2>Google Takvim (isteğe bağlı)</h2>
   <p>Google Takvim'i bağlarsan doğrudan Google ile oturum açarsın. Volute bir erişim anahtarı alır, bunu cihazındaki iOS Anahtar Zinciri'nde saklar ve takvim verilerini doğrudan cihazın ile Google arasında aktarır. Bize hiçbir kopya gelmez. Bağlantıyı Volute ayarlarından kesebilir ya da <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> adresinden erişimi kaldırabilirsin.</p>
   <p>Volute'nin Google API'lerinden aldığı bilgileri kullanması ve aktarması, Sınırlı Kullanım (Limited Use) koşulları dahil <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Hizmetleri Kullanıcı Verileri Politikası</a>'na uygundur. Google verileri yalnızca takvimini uygulamada göstermek ve düzenlemek için kullanılır; kimseye aktarılmaz, reklam için kullanılmaz ve insanlar tarafından okunmaz.</p>
 
   <h2>Çökme ve tanılama raporları</h2>
-  <p>iOS, çökme ve donma raporlarını uygulamaya verebilir (Apple MetricKit). Volute bunları cihazında, Ayarlar › Tanılama altında tutar. Yalnızca sen kendin paylaşmayı seçersen bize ulaşır.</p>
+  <p>iOS, çökme ve donma raporlarını uygulamaya verebilir (Apple MetricKit). Volute bunları cihazında, Ayarlar › Gizlilik altında tutar. Yalnızca sen kendin paylaşmayı seçersen bize ulaşır.</p>
 
   <h2>Yapmadıklarımız</h2>
   <ul>
@@ -130,8 +153,7 @@
   <p>Bu politika değişirse yeni sürüm bu sayfada yeni tarihiyle yayımlanır.</p>
 </article>
 
-<!-- ============================ DEUTSCH ============================ -->
-<article data-l="de">
+<article data-l="de" lang="de">
   <div class="eyebrow">Volute: Zeitspirale</div>
   <h1>Datenschutzerklärung</h1>
   <div class="meta">Gültig ab 15. Dezember 2026</div>
@@ -155,17 +177,21 @@
     <li><b>Apple Health:</b> nur lesend, Schlaf und Trainings (mit Energie und Distanz), um sie auf der Spirale darzustellen. Volute schreibt nie in Health, sendet Gesundheitsdaten nirgendwohin, synchronisiert sie nicht mit iCloud, nimmt sie weder in Gerätebackups noch in von dir erstellte Backup- und Exportdateien auf und nutzt sie nie für Werbung oder Marketing.</li>
     <li><b>Standort (während der Nutzung):</b> um Tag und Nacht, Sonnenauf- und -untergang und das Wetter für deinen Ort zu berechnen. Nur wenn du es anforderst, nicht im Hintergrund.</li>
     <li><b>Fotos:</b> um die Fotos des Tages zu zeigen, den du ansiehst. Sie werden auf dem Gerät gelesen und nie hochgeladen.</li>
+    <li><b>Mitteilungen:</b> für Erinnerungen und den Tagesplan. Sie werden auf deinem Gerät geplant; kein Server sendet sie.</li>
   </ul>
 
   <h2>Wetter</h2>
   <p>Das Wetter kommt von Apple Wetter (WeatherKit), das zur Beantwortung der Anfrage deinen Standort erhält; es gilt Apples Datenschutzrichtlinie. Wenn Apple Wetter nicht verfügbar ist, fragt Volute stattdessen <a href="https://open-meteo.com/">Open-Meteo</a>, das nur auf etwa 1 km gerundete Koordinaten und keine Kennung erhält. Das Wetter wird auch für den Ort eines Termins, den du bearbeitest, und deiner Termine in den nächsten fünf Tagen abgefragt, wenn sie weit von dir entfernt sind, ebenso gerundet und ohne Angabe, worum es sich handelt. Ist das Wetter ausgeschaltet, wird nichts abgefragt.</p>
+
+  <h2>Karten, Kalenderlinks und Unterstützung</h2>
+  <p>Ortssuche und Fahrzeit kommen von Apple Karten, das den eingegebenen Text oder Start und Ziel erhält; es gilt die Datenschutzrichtlinie von Apple. Abonnierst du einen Kalenderlink, lädt Volute ihn direkt von dieser Adresse. Wenn du Volute unterstützt, wickelt der App Store von Apple die Zahlung ab; wir sehen deine Zahlungsdaten nie.</p>
 
   <h2>Google Kalender (optional)</h2>
   <p>Wenn du Google Kalender verbindest, meldest du dich direkt bei Google an. Volute erhält ein Zugriffstoken, speichert es im iOS-Schlüsselbund auf deinem Gerät und tauscht Kalenderdaten direkt zwischen deinem Gerät und Google aus. Keine Kopie gelangt zu uns. Du kannst die Verbindung in den Einstellungen von Volute trennen oder den Zugriff unter <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> widerrufen.</p>
   <p>Die Nutzung und Übertragung von Informationen, die Volute über Google APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Google-Daten werden nur verwendet, um deinen Kalender in der App anzuzeigen und zu bearbeiten; sie werden an niemanden übertragen, nicht für Werbung genutzt und nicht von Menschen gelesen.</p>
 
   <h2>Absturz- und Diagnoseberichte</h2>
-  <p>iOS kann der App Absturz- und Hängeberichte übergeben (Apple MetricKit). Volute speichert sie auf deinem Gerät unter Einstellungen › Diagnose. Sie erreichen uns nur, wenn du sie selbst teilst.</p>
+  <p>iOS kann der App Absturz- und Hängeberichte übergeben (Apple MetricKit). Volute speichert sie auf deinem Gerät unter Einstellungen › Datenschutz. Sie erreichen uns nur, wenn du sie selbst teilst.</p>
 
   <h2>Was wir nicht tun</h2>
   <ul>
@@ -183,7 +209,8 @@
   <h2>Änderungen</h2>
   <p>Wenn sich diese Erklärung ändert, wird die neue Fassung mit neuem Datum auf dieser Seite veröffentlicht.</p>
 </article>
-<article data-l="ja">
+
+<article data-l="ja" lang="ja">
   <div class="eyebrow">Volute: 時間のスパイラル</div>
   <h1>プライバシーポリシー</h1>
   <div class="meta">施行日：2026年12月15日</div>
@@ -207,17 +234,21 @@
     <li><b>Appleヘルスケア：</b>読み取りのみ。睡眠とワークアウト（消費エネルギーと距離を含む）をスパイラルに描くため。Voluteはヘルスケアに書き込まず、ヘルスケアのデータをどこにも送らず、iCloudにも同期せず、デバイスのバックアップや、あなたが作成するバックアップ・書き出しファイルにも含めません。広告やマーケティングに使うこともありません。</li>
     <li><b>位置情報（アプリの使用中）：</b>いる場所の昼と夜、日の出と日の入り、天気を計算するため。あなたが求めたときに使い、バックグラウンドでは使いません。</li>
     <li><b>写真：</b>見ている日の写真を表示するため。写真はデバイス上で読み取られ、アップロードされることはありません。</li>
+    <li><b>通知：</b>リマインダーと1日のプランのため。デバイス上で予約され、サーバから送られることはありません。</li>
   </ul>
 
   <h2>天気</h2>
   <p>天気はApple Weather（WeatherKit）から取得し、リクエストに応えるためにAppleが位置情報を受け取ります。Appleのプライバシーポリシーが適用されます。Apple Weatherを利用できない場合、Voluteは代わりに<a href="https://open-meteo.com/">Open-Meteo</a>に問い合わせます。Open-Meteoが受け取るのは約1 kmに丸めた座標だけで、識別子は含まれません。編集中の予定と今後5日間の予定の場所が離れている場合は、その場所についても、同じように丸めた座標で、予定の内容を伝えずに天気を問い合わせます。天気をオフにしている場合は、何も問い合わせません。</p>
+
+  <h2>マップ、カレンダーのリンク、サポート</h2>
+  <p>場所の検索と移動時間はAppleマップから取得し、入力した文字、または出発地と目的地が送られます。Appleのプライバシーポリシーが適用されます。カレンダーのリンクを照会すると、Voluteはそのアドレスから直接ダウンロードします。Voluteを支援する場合、支払いはAppleのApp Storeが処理し、私たちが支払い情報を見ることはありません。</p>
 
   <h2>Googleカレンダー（任意）</h2>
   <p>Googleカレンダーを接続する場合、Googleに直接サインインします。Voluteはアクセストークンを受け取ってデバイスのiOSキーチェーンに保管し、カレンダーのデータをデバイスとGoogleの間で直接やり取りします。私たちにコピーが届くことはありません。接続はVoluteの設定で解除できるほか、<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>でアクセスを取り消すこともできます。</p>
   <p>VoluteによるGoogle APIから受け取った情報の使用と転送は、限定使用の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>に従います。Googleのデータはアプリ内でカレンダーを表示・編集するためだけに使われ、誰にも転送されず、広告に使われず、人が読むこともありません。</p>
 
   <h2>クラッシュと診断のレポート</h2>
-  <p>iOSはクラッシュやフリーズのレポートをアプリに渡すことがあります（Apple MetricKit）。Voluteはそれをデバイスの「設定 › 診断」に保管します。あなたが自分で共有することを選んだ場合にのみ、私たちに送られます。</p>
+  <p>iOSはクラッシュやフリーズのレポートをアプリに渡すことがあります（Apple MetricKit）。Voluteはそれをデバイスの「設定 › プライバシー」に保管します。あなたが自分で共有することを選んだ場合にのみ、私たちに送られます。</p>
 
   <h2>私たちが行わないこと</h2>
   <ul>
@@ -235,7 +266,8 @@
   <h2>変更</h2>
   <p>このポリシーを変更する場合は、新しい日付とともにこのページで公開します。</p>
 </article>
-<article data-l="fr">
+
+<article data-l="fr" lang="fr">
   <div class="eyebrow">Volute : Spirale du temps</div>
   <h1>Politique de confidentialité</h1>
   <div class="meta">En vigueur le 15 décembre 2026</div>
@@ -259,17 +291,21 @@
     <li><b>Apple Santé :</b> en lecture seule, le sommeil et les entraînements (avec leur énergie et leur distance), pour les dessiner sur la spirale. Volute n’écrit jamais dans Santé, n’envoie jamais de données de santé nulle part, ne les synchronise pas avec iCloud, ne les inclut ni dans les sauvegardes de l’appareil ni dans les fichiers de sauvegarde et d’export que vous créez, et ne les utilise jamais à des fins de publicité ou de marketing.</li>
     <li><b>Localisation (lorsque l’app est active) :</b> pour calculer le jour et la nuit, le lever et le coucher du soleil et la météo là où vous êtes. Utilisée quand vous le demandez, pas en arrière-plan.</li>
     <li><b>Photos :</b> pour afficher les photos du jour que vous consultez. Les photos sont lues sur votre appareil et ne sont jamais envoyées.</li>
+    <li><b>Notifications :</b> pour les rappels et le programme du jour. Elles sont programmées sur votre appareil ; aucun serveur ne les envoie.</li>
   </ul>
 
   <h2>Météo</h2>
   <p>La météo provient d’Apple Météo (WeatherKit), qui reçoit votre position pour répondre à la requête ; la politique de confidentialité d’Apple s’applique. Si Apple Météo n’est pas disponible, Volute interroge à la place <a href="https://open-meteo.com/">Open-Meteo</a>, qui ne reçoit que des coordonnées arrondies à environ 1 km, sans aucun identifiant. La météo est aussi demandée pour le lieu d’un événement que vous modifiez et de vos événements des cinq prochains jours, s’ils sont loin de vous, arrondis de la même manière et sans préciser de quel événement il s’agit. Si la météo est désactivée, rien n’est demandé.</p>
+
+  <h2>Plans, liens de calendrier et soutien</h2>
+  <p>La recherche de lieux et le temps de trajet viennent d’Apple Plans, qui reçoit le texte saisi, ou le départ et la destination ; la politique de confidentialité d’Apple s’applique. Si vous vous abonnez à un lien de calendrier, Volute le télécharge directement depuis cette adresse. Si vous choisissez de soutenir Volute, l’App Store d’Apple gère le paiement ; nous ne voyons jamais vos données de paiement.</p>
 
   <h2>Google Agenda (facultatif)</h2>
   <p>Si vous connectez Google Agenda, vous vous connectez directement auprès de Google. Volute reçoit un jeton d’accès, le conserve dans le trousseau iOS de votre appareil et échange les données de calendrier directement entre votre appareil et Google. Aucune copie ne nous parvient. Vous pouvez vous déconnecter dans les réglages de Volute ou révoquer l’accès sur <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
   <p>L’utilisation et le transfert par Volute des informations reçues des API Google respectent la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, y compris les exigences d’utilisation limitée. Les données Google servent uniquement à afficher et modifier votre calendrier dans l’app ; elles ne sont transférées à personne, ne servent pas à la publicité et ne sont pas lues par des humains.</p>
 
   <h2>Rapports de plantage et de diagnostic</h2>
-  <p>iOS peut transmettre à l’app des rapports de plantage et de blocage (Apple MetricKit). Volute les conserve sur votre appareil, dans Réglages › Diagnostics. Ils ne nous sont envoyés que si vous choisissez vous-même de les partager.</p>
+  <p>iOS peut transmettre à l’app des rapports de plantage et de blocage (Apple MetricKit). Volute les conserve sur votre appareil, dans Réglages › Confidentialité. Ils ne nous sont envoyés que si vous choisissez vous-même de les partager.</p>
 
   <h2>Ce que nous ne faisons pas</h2>
   <ul>
@@ -288,8 +324,977 @@
   <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date.</p>
 </article>
 
+<article data-l="ar" lang="ar" dir="rtl">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>سياسة الخصوصية</h1>
+  <div class="meta">سارية اعتبارًا من 15 ديسمبر 2026</div>
+
+  <div class="summary"><p><b>باختصار:</b> لا يوجد في Volute حساب ولا خادم ولا إعلانات ولا تحليلات ولا تتبّع. يبقى تقويمك على جهازك. إذا فعّلت iCloud فإنه يُزامَن عبر قاعدة بيانات iCloud الخاصة بك، ولا يمكننا قراءتها. لا يتلقى المطوّر بياناتك أبدًا.</p></div>
+
+  <h2>من المسؤول</h2>
+  <p>المسؤول عن Volute هو Utku Çıkmaz، هامبورغ، ألمانيا، <a data-email href="#">utkucikmaz@gmail.com</a> («نحن»).</p>
+
+  <h2>البيانات المحفوظة على جهازك</h2>
+  <p>تُحفظ الأحداث ولحظات الحياة والإعدادات وساعات العمل التي تُدخلها على جهازك فقط، داخل المساحة الخاصة بالتطبيق. وينطبق ذلك على البيانات التي يشاركها التطبيق مع أدواته.</p>
+
+  <h2>مزامنة iCloud (اختيارية)</h2>
+  <p>إذا فعّلت المزامنة، تُحفظ أحداثك في <b>قاعدة البيانات الخاصة</b> بحسابك في iCloud عبر CloudKit من Apple، وبعض الإعدادات في مخزن القيم في iCloud. هذه البيانات ملك لحسابك لدى Apple؛ لا يمكننا رؤيتها أو الوصول إليها. وتنطبق سياسة خصوصية Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. لا تُزامَن بيانات الصحة والصور وجهات الاتصال أبدًا.</p>
+
+  <h2>الأذونات التي يمكنك منحها</h2>
+  <p>كل إذن اختياري، ويعمل Volute من دونها كلها.</p>
+  <ul>
+    <li><b>التقويمات والتذكيرات:</b> لعرض أحداثك وتذكيراتك على الدوامة وحفظ تعديلاتك. تُقرأ وتُكتب على جهازك عبر أنظمة Apple.</li>
+    <li><b>جهات الاتصال:</b> الأسماء وأعياد الميلاد فقط، لعرض أعياد الميلاد. وتبقى على جهازك.</li>
+    <li><b>صحة Apple:</b> للقراءة فقط، النوم والتمارين (مع الطاقة والمسافة) لرسمها على الدوامة. لا يكتب Volute في تطبيق صحتي أبدًا، ولا يرسل بيانات الصحة إلى أي جهة، ولا يزامنها مع iCloud، ويستبعدها من نسخ الجهاز الاحتياطية ومن ملفات النسخ والتصدير التي تنشئها، ولا يستخدمها أبدًا للإعلان أو التسويق.</li>
+    <li><b>الموقع (أثناء استخدام التطبيق):</b> لحساب الليل والنهار والشروق والغروب والطقس في مكانك. يُستخدم عندما تطلبه، لا في الخلفية.</li>
+    <li><b>الصور:</b> لعرض صور اليوم الذي تنظر إليه. تُقرأ على جهازك ولا تُرفع أبدًا.</li>
+    <li><b>الإشعارات:</b> للتذكيرات وخطة اليوم. تُجدوَل على جهازك ولا يرسلها أي خادم.</li>
+  </ul>
+
+  <h2>الطقس</h2>
+  <p>يأتي الطقس من Apple Weather ‏(WeatherKit) الذي يتلقى موقعك للإجابة؛ وتنطبق سياسة خصوصية Apple. إذا لم يكن متاحًا، يسأل Volute خدمة <a href="https://open-meteo.com/">Open-Meteo</a> التي تتلقى إحداثيات مقرّبة إلى نحو كيلومتر واحد فقط ومن دون أي معرّف. ويُطلب الطقس أيضًا لمكان الحدث الذي تعدّله ولأحداثك في الأيام الخمسة القادمة إن كانت بعيدة عنك، بالتقريب نفسه ومن دون ذكر الحدث. وعند إيقاف الطقس لا يُطلب شيء.</p>
+
+  <h2>الخرائط وروابط التقويم والدعم</h2>
+  <p>يأتي البحث عن الأماكن ومدة الطريق من خرائط Apple التي تتلقى النص الذي تكتبه أو نقطتي الانطلاق والوصول؛ وتنطبق سياسة خصوصية Apple. إذا اشتركت في رابط تقويم، يُنزّله Volute مباشرة من ذلك العنوان. وإذا اخترت دعم Volute، يتولى App Store من Apple عملية الدفع؛ ولا نرى بيانات الدفع أبدًا.</p>
+
+  <h2>تقويم Google (اختياري)</h2>
+  <p>إذا ربطت تقويم Google فإنك تسجّل الدخول لدى Google مباشرة. يتلقى Volute مفتاح وصول ويحفظه في سلسلة مفاتيح iOS على جهازك، ويتبادل بيانات التقويم مباشرة بين جهازك وGoogle. لا تصلنا أي نسخة. يمكنك إلغاء الربط من إعدادات Volute أو سحب الإذن من <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>يلتزم استخدام Volute للمعلومات الواردة من واجهات Google ونقلها بـ<a href="https://developers.google.com/terms/api-services-user-data-policy">سياسة بيانات مستخدمي خدمات Google API</a>، بما في ذلك متطلبات الاستخدام المحدود. تُستخدم بيانات Google فقط لعرض تقويمك وتعديله في التطبيق؛ ولا تُنقل إلى أحد ولا تُستخدم للإعلان ولا يقرؤها بشر.</p>
+
+  <h2>تقارير الأعطال والتشخيص</h2>
+  <p>قد يسلّم iOS التطبيق تقارير عن الأعطال والتجمّد (Apple MetricKit). يحفظها Volute على جهازك في إعدادات › خصوصية. ولا تصل إلينا إلا إذا اخترت مشاركتها بنفسك.</p>
+
+  <h2>ما لا نفعله</h2>
+  <ul>
+    <li>لا حساب ولا تسجيل ولا خادم للمطوّر.</li>
+    <li>لا أدوات تحليل أو إعلان أو تتبّع، ولا تتبّع عبر التطبيقات أو المواقع.</li>
+    <li>لا نبيع البيانات الشخصية ولا نشاركها.</li>
+  </ul>
+
+  <h2>الأطفال</h2>
+  <p>يناسب Volute جميع الأعمار ولا يجمع بيانات من أحد، بمن فيهم الأطفال.</p>
+
+  <h2>حقوقك وحذف بياناتك</h2>
+  <p>لأننا لا نملك بيانات عنك، فليس لدينا ما نسلّمه أو نحذفه. التحكم بيدك: احذف التطبيق لإزالة بياناته من الجهاز؛ واحذف البيانات المتزامنة من إعدادات iOS › [اسمك] › iCloud › إدارة تخزين الحساب › Volute؛ وألغِ ربط Google من إعدادات Volute. وبحسب مكان إقامتك (مثل اللائحة العامة لحماية البيانات في الاتحاد الأوروبي) لك حق الاطلاع والتصحيح والحذف وتقديم شكوى إلى جهة رقابية؛ راسلنا بأي سؤال.</p>
+
+  <h2>التغييرات</h2>
+  <p>إذا تغيّرت هذه السياسة، تُنشر النسخة الجديدة في هذه الصفحة بتاريخ جديد.</p>
+</article>
+
+<article data-l="ca" lang="ca">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Política de privacitat</h1>
+  <div class="meta">En vigor des del 15 de desembre de 2026</div>
+
+  <div class="summary"><p><b>En resum:</b> Volute no té comptes, servidor, anuncis, analítiques ni seguiment. El teu calendari es queda al dispositiu. Si actives l'iCloud, se sincronitza a través de la teva base de dades privada de l'iCloud, que no podem llegir. El desenvolupador no rep mai les teves dades.</p></div>
+
+  <h2>Qui n'és responsable</h2>
+  <p>Volute és obra d'Utku Çıkmaz, Hamburg, Alemanya, <a data-email href="#">utkucikmaz@gmail.com</a> («nosaltres»).</p>
+
+  <h2>Dades desades al dispositiu</h2>
+  <p>Els esdeveniments, moments de vida, ajustos i horaris que introdueixes es desen només al teu dispositiu, a l'emmagatzematge privat de l'app. El mateix val per a les dades que l'app comparteix amb els seus widgets.</p>
+
+  <h2>Sincronització amb l'iCloud (opcional)</h2>
+  <p>Si actives la sincronització, els teus esdeveniments es desen a la <b>base de dades privada</b> del teu compte d'iCloud mitjançant CloudKit d'Apple, i alguns ajustos a l'emmagatzematge de claus i valors de l'iCloud. Aquestes dades pertanyen al teu compte d'Apple; no les podem veure ni hi podem accedir. S'aplica la política de privacitat d'Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Les dades de salut, les fotos i els contactes no se sincronitzen mai.</p>
+
+  <h2>Permisos que pots concedir</h2>
+  <p>Tots els permisos són opcionals. Volute funciona sense cap.</p>
+  <ul>
+    <li><b>Calendaris i Recordatoris:</b> per mostrar els teus esdeveniments i recordatoris a l'espiral i desar els canvis que facis. Es llegeixen i s'escriuen al dispositiu mitjançant els sistemes d'Apple.</li>
+    <li><b>Contactes:</b> només noms i aniversaris, per mostrar els aniversaris. No surten del dispositiu.</li>
+    <li><b>Salut d'Apple:</b> només lectura, son i entrenaments (amb l'energia i la distància), per dibuixar-los a l'espiral. Volute no escriu mai a Salut, no envia mai dades de salut enlloc, no les sincronitza amb l'iCloud, les exclou de les còpies del dispositiu i dels fitxers de còpia i exportació que crees, i no les fa servir mai per a publicitat ni màrqueting.</li>
+    <li><b>Ubicació (mentre fas servir l'app):</b> per calcular el dia i la nit, la sortida i la posta de sol, i el temps on ets. Es fa servir quan ho demanes, no en segon pla.</li>
+    <li><b>Fotos:</b> per mostrar les fotos del dia que estàs mirant. Es llegeixen al dispositiu i no es pugen mai.</li>
+    <li><b>Notificacions:</b> per als recordatoris i el pla del dia. Es programen al dispositiu; cap servidor no les envia.</li>
+  </ul>
+
+  <h2>El temps</h2>
+  <p>El temps prové d'Apple Weather (WeatherKit), que rep la teva ubicació per respondre; s'aplica la política de privacitat d'Apple. Si Apple Weather no està disponible, Volute consulta <a href="https://open-meteo.com/">Open-Meteo</a>, que només rep coordenades arrodonides a 1 km aproximadament, sense cap identificador. També es consulta el temps del lloc d'un esdeveniment que estàs editant i dels esdeveniments dels pròxims cinc dies si són lluny de tu, amb el mateix arrodoniment i sense dir de quin esdeveniment es tracta. Amb el temps desactivat no es consulta res.</p>
+
+  <h2>Mapes, enllaços de calendari i suport</h2>
+  <p>La cerca de llocs i la durada del trajecte provenen de Mapes d'Apple, que rep el text que escrius o el punt de sortida i la destinació; s'aplica la política de privacitat d'Apple. Si et subscrius a un enllaç de calendari, Volute el baixa directament d'aquella adreça. Si decideixes donar suport a Volute, el pagament el gestiona l'App Store d'Apple; no veiem mai les teves dades de pagament.</p>
+
+  <h2>Google Calendar (opcional)</h2>
+  <p>Si connectes Google Calendar, inicies sessió directament amb Google. Volute rep una clau d'accés, la desa al clauer d'iOS del teu dispositiu i intercanvia les dades del calendari directament entre el dispositiu i Google. No en rebem cap còpia. Pots desconnectar-lo a la configuració de Volute o revocar l'accés a <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>L'ús i la transferència que fa Volute de la informació rebuda de les API de Google compleixen la <a href="https://developers.google.com/terms/api-services-user-data-policy">política de dades d'usuari dels serveis d'API de Google</a>, inclosos els requisits d'ús limitat. Les dades de Google només es fan servir per mostrar i editar el calendari a l'app; no es transfereixen a ningú, no es fan servir per a publicitat i cap persona no les llegeix.</p>
+
+  <h2>Informes d'errors i diagnòstic</h2>
+  <p>L'iOS pot lliurar a l'app informes d'errors i bloquejos (MetricKit d'Apple). Volute els desa al dispositiu, a Configuració › Privadesa. Només ens arriben si decideixes compartir-los tu.</p>
+
+  <h2>El que no fem</h2>
+  <ul>
+    <li>Sense comptes, sense registre, sense servidor del desenvolupador.</li>
+    <li>Sense eines d'analítica, publicitat o seguiment, i sense seguiment entre apps o webs.</li>
+    <li>No venem ni compartim dades personals.</li>
+  </ul>
+
+  <h2>Infants</h2>
+  <p>Volute és adequada per a totes les edats i no recull dades de ningú, tampoc d'infants.</p>
+
+  <h2>Els teus drets i la supressió de les dades</h2>
+  <p>Com que no tenim dades teves, no hi ha res que puguem lliurar o esborrar. Tu tens el control: suprimeix l'app per esborrar les seves dades del dispositiu; suprimeix les dades sincronitzades a la configuració de l'iOS › [el teu nom] › iCloud › Gestiona l'emmagatzematge del compte › Volute; desconnecta Google a la configuració de Volute. Segons on visquis (per exemple, l'RGPD a la UE) tens dret d'accés, rectificació, supressió i reclamació davant d'una autoritat de control; escriu-nos amb qualsevol pregunta.</p>
+
+  <h2>Canvis</h2>
+  <p>Si aquesta política canvia, la nova versió es publicarà en aquesta pàgina amb una data nova.</p>
+</article>
+
+<article data-l="da" lang="da">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Privatlivspolitik</h1>
+  <div class="meta">Gælder fra 15. december 2026</div>
+
+  <div class="summary"><p><b>Kort sagt:</b> Volute har ingen konto, ingen server, ingen reklamer, ingen analyse og ingen sporing. Din kalender bliver på din enhed. Hvis du slår iCloud til, synkroniseres den via din egen private iCloud-database, som vi ikke kan læse. Udvikleren modtager aldrig dine data.</p></div>
+
+  <h2>Hvem er ansvarlig</h2>
+  <p>Volute er lavet af Utku Çıkmaz, Hamborg, Tyskland, <a data-email href="#">utkucikmaz@gmail.com</a> (“vi”).</p>
+
+  <h2>Data på din enhed</h2>
+  <p>De begivenheder, livsøjeblikke, indstillinger og arbejdstider, du indtaster, gemmes kun på din enhed i appens private lager. Det samme gælder de data, appen deler med sine widgets.</p>
+
+  <h2>iCloud-synkronisering (valgfrit)</h2>
+  <p>Hvis du slår synkronisering til, gemmes dine begivenheder i den <b>private database</b> på din egen iCloud-konto via Apples CloudKit, og nogle få indstillinger i iClouds nøgle-værdi-lager. Dataene tilhører din Apple-konto; vi kan hverken se eller tilgå dem. Apples privatlivspolitik gælder: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Sundhedsdata, fotos og kontakter synkroniseres aldrig.</p>
+
+  <h2>Tilladelser, du kan give</h2>
+  <p>Alle tilladelser er valgfrie. Volute fungerer uden dem.</p>
+  <ul>
+    <li><b>Kalendere og Påmindelser:</b> for at vise dine begivenheder og påmindelser på spiralen og gemme dine ændringer. Læses og skrives på din enhed via Apples systemer.</li>
+    <li><b>Kontakter:</b> kun navne og fødselsdage, for at vise fødselsdage. De bliver på din enhed.</li>
+    <li><b>Apple Health (Sundhed):</b> kun læsning, søvn og træning (med energi og distance), for at tegne dem på spiralen. Volute skriver aldrig i Sundhed, sender aldrig sundhedsdata nogen steder hen, synkroniserer dem ikke med iCloud, holder dem ude af enhedens sikkerhedskopier og af de backup- og eksportfiler, du laver, og bruger dem aldrig til reklame eller markedsføring.</li>
+    <li><b>Lokalitet (mens appen bruges):</b> for at beregne dag og nat, solopgang og solnedgang og vejret, hvor du er. Bruges, når du beder om det, ikke i baggrunden.</li>
+    <li><b>Fotos:</b> for at vise fotos fra den dag, du ser på. De læses på din enhed og uploades aldrig.</li>
+    <li><b>Notifikationer:</b> til påmindelser og dagens plan. De planlægges på din enhed; ingen server sender dem.</li>
+  </ul>
+
+  <h2>Vejr</h2>
+  <p>Vejret kommer fra Apple Weather (WeatherKit), som modtager din placering for at svare; Apples privatlivspolitik gælder. Hvis Apple Weather ikke er tilgængelig, spørger Volute <a href="https://open-meteo.com/">Open-Meteo</a>, som kun modtager koordinater afrundet til ca. 1 km og ingen identifikator. Vejret hentes også for stedet for en begivenhed, du redigerer, og for dine begivenheder de næste fem dage, hvis de er langt fra dig, afrundet på samme måde og uden at sige, hvilken begivenhed det er. Når vejret er slået fra, hentes intet.</p>
+
+  <h2>Kort, kalenderlinks og støtte</h2>
+  <p>Stedsøgning og køretid kommer fra Apple Kort, som modtager den tekst, du skriver, eller start og mål; Apples privatlivspolitik gælder. Hvis du abonnerer på et kalenderlink, henter Volute det direkte fra den adresse. Hvis du vælger at støtte Volute, håndteres betalingen af Apples App Store; vi ser aldrig dine betalingsoplysninger.</p>
+
+  <h2>Google Kalender (valgfrit)</h2>
+  <p>Hvis du forbinder Google Kalender, logger du ind direkte hos Google. Volute modtager en adgangsnøgle, gemmer den i iOS-nøgleringen på din enhed og udveksler kalenderdata direkte mellem din enhed og Google. Vi får ingen kopi. Du kan afbryde forbindelsen i Volutes indstillinger eller tilbagekalde adgangen på <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Volutes brug og overførsel af oplysninger fra Googles API'er overholder <a href="https://developers.google.com/terms/api-services-user-data-policy">Googles politik for brugerdata i API-tjenester</a>, herunder kravene om begrænset brug. Google-data bruges kun til at vise og redigere din kalender i appen; de overføres ikke til nogen, bruges ikke til reklame og læses ikke af mennesker.</p>
+
+  <h2>Nedbruds- og diagnoserapporter</h2>
+  <p>iOS kan give appen rapporter om nedbrud og frysninger (Apple MetricKit). Volute gemmer dem på din enhed under Indstillinger › Privatliv. Vi får dem kun, hvis du selv vælger at dele dem.</p>
+
+  <h2>Det gør vi ikke</h2>
+  <ul>
+    <li>Ingen konto, ingen tilmelding, ingen udviklerserver.</li>
+    <li>Ingen værktøjer til analyse, reklame eller sporing, og ingen sporing på tværs af apps eller websteder.</li>
+    <li>Vi sælger eller deler ikke persondata.</li>
+  </ul>
+
+  <h2>Børn</h2>
+  <p>Volute er egnet til alle aldre og indsamler ikke data fra nogen, heller ikke børn.</p>
+
+  <h2>Dine rettigheder og sletning af data</h2>
+  <p>Da vi ikke har data om dig, er der intet, vi kan udlevere eller slette. Du bestemmer: slet appen for at fjerne dens data fra enheden; fjern synkroniserede data i iOS-indstillinger › [dit navn] › iCloud › Administrer kontolagring › Volute; afbryd Google i Volutes indstillinger. Afhængigt af, hvor du bor (f.eks. GDPR i EU), har du ret til indsigt, rettelse, sletning og klage til en tilsynsmyndighed; skriv til os med spørgsmål.</p>
+
+  <h2>Ændringer</h2>
+  <p>Hvis politikken ændres, offentliggøres den nye version på denne side med en ny dato.</p>
+</article>
+
+<article data-l="es" lang="es">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Política de privacidad</h1>
+  <div class="meta">En vigor desde el 15 de diciembre de 2026</div>
+
+  <div class="summary"><p><b>En resumen:</b> Volute no tiene cuentas, servidor, anuncios, analíticas ni rastreo. Tu calendario se queda en tu dispositivo. Si activas iCloud, se sincroniza a través de tu propia base de datos privada de iCloud, que no podemos leer. El desarrollador nunca recibe tus datos.</p></div>
+
+  <h2>Quién es responsable</h2>
+  <p>Volute es obra de Utku Çıkmaz, Hamburgo, Alemania, <a data-email href="#">utkucikmaz@gmail.com</a> («nosotros»).</p>
+
+  <h2>Datos guardados en tu dispositivo</h2>
+  <p>Los eventos, momentos de vida, ajustes y horarios que introduces se guardan solo en tu dispositivo, en el almacenamiento privado de la app. Lo mismo vale para los datos que la app comparte con sus widgets.</p>
+
+  <h2>Sincronización con iCloud (opcional)</h2>
+  <p>Si activas la sincronización, tus eventos se guardan en la <b>base de datos privada</b> de tu propia cuenta de iCloud mediante CloudKit de Apple, y algunos ajustes en el almacenamiento de claves y valores de iCloud. Esos datos pertenecen a tu cuenta de Apple; no podemos verlos ni acceder a ellos. Se aplica la política de privacidad de Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Los datos de salud, las fotos y los contactos nunca se sincronizan.</p>
+
+  <h2>Permisos que puedes conceder</h2>
+  <p>Todos los permisos son opcionales. Volute funciona sin ninguno de ellos.</p>
+  <ul>
+    <li><b>Calendarios y Recordatorios:</b> para mostrar tus eventos y recordatorios en la espiral y guardar los cambios que hagas. Se leen y escriben en tu dispositivo mediante los sistemas de Apple.</li>
+    <li><b>Contactos:</b> solo nombres y cumpleaños, para mostrar los cumpleaños. No salen de tu dispositivo.</li>
+    <li><b>Apple Salud:</b> solo lectura, sueño y entrenamientos (con su energía y distancia), para dibujarlos en la espiral. Volute nunca escribe en Salud, nunca envía datos de salud a ningún sitio, no los sincroniza con iCloud, los excluye de las copias del dispositivo y de los archivos de copia y exportación que creas, y nunca los usa para publicidad ni marketing.</li>
+    <li><b>Ubicación (mientras usas la app):</b> para calcular el día y la noche, el amanecer y el atardecer, y el tiempo donde estás. Se usa cuando lo pides, no en segundo plano.</li>
+    <li><b>Fotos:</b> para mostrar las fotos del día que estás viendo. Se leen en tu dispositivo y nunca se suben.</li>
+    <li><b>Notificaciones:</b> para los recordatorios y el plan del día. Se programan en tu dispositivo; ningún servidor las envía.</li>
+  </ul>
+
+  <h2>El tiempo</h2>
+  <p>El tiempo procede de Apple Weather (WeatherKit), que recibe tu ubicación para responder; se aplica la política de privacidad de Apple. Si Apple Weather no está disponible, Volute consulta <a href="https://open-meteo.com/">Open-Meteo</a>, que solo recibe coordenadas redondeadas a 1 km aproximadamente, sin ningún identificador. También se consulta el tiempo del lugar de un evento que estás editando y de tus eventos de los próximos cinco días si están lejos de ti, con el mismo redondeo y sin decir de qué evento se trata. Con el tiempo desactivado no se consulta nada.</p>
+
+  <h2>Mapas, enlaces de calendario y apoyo</h2>
+  <p>La búsqueda de lugares y la duración del trayecto proceden de Mapas de Apple, que recibe el texto que escribes o el punto de partida y el destino; se aplica la política de privacidad de Apple. Si te suscribes a un enlace de calendario, Volute lo descarga directamente de esa dirección. Si decides apoyar a Volute, el pago lo gestiona el App Store de Apple; nunca vemos tus datos de pago.</p>
+
+  <h2>Google Calendar (opcional)</h2>
+  <p>Si conectas Google Calendar, inicias sesión directamente con Google. Volute recibe una clave de acceso, la guarda en el llavero de iOS de tu dispositivo e intercambia los datos del calendario directamente entre tu dispositivo y Google. No recibimos ninguna copia. Puedes desconectarlo en los ajustes de Volute o revocar el acceso en <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>El uso y la transferencia que hace Volute de la información recibida de las API de Google cumplen la <a href="https://developers.google.com/terms/api-services-user-data-policy">política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de uso limitado. Los datos de Google solo se usan para mostrar y editar tu calendario en la app; no se transfieren a nadie, no se usan para publicidad y ninguna persona los lee.</p>
+
+  <h2>Informes de fallos y diagnóstico</h2>
+  <p>iOS puede entregar a la app informes de fallos y bloqueos (MetricKit de Apple). Volute los guarda en tu dispositivo, en Configuración › Privacidad. Solo nos llegan si decides compartirlos tú.</p>
+
+  <h2>Lo que no hacemos</h2>
+  <ul>
+    <li>Sin cuentas, sin registro, sin servidor del desarrollador.</li>
+    <li>Sin herramientas de analítica, publicidad o rastreo, y sin seguimiento entre apps o sitios web.</li>
+    <li>No vendemos ni compartimos datos personales.</li>
+  </ul>
+
+  <h2>Menores</h2>
+  <p>Volute es adecuada para todas las edades y no recoge datos de nadie, tampoco de menores.</p>
+
+  <h2>Tus derechos y la eliminación de tus datos</h2>
+  <p>Como no tenemos datos tuyos, no hay nada que podamos entregar o borrar. Tú tienes el control: elimina la app para borrar sus datos del dispositivo; elimina los datos sincronizados en los ajustes de iOS › [tu nombre] › iCloud › Gestionar almacenamiento de la cuenta › Volute; desconecta Google en los ajustes de Volute. Según dónde vivas (por ejemplo, el RGPD en la UE) tienes derecho de acceso, rectificación, supresión y reclamación ante una autoridad de control; escríbenos con cualquier pregunta.</p>
+
+  <h2>Cambios</h2>
+  <p>Si esta política cambia, la nueva versión se publicará en esta página con una fecha nueva.</p>
+</article>
+
+<article data-l="he" lang="he" dir="rtl">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>מדיניות פרטיות</h1>
+  <div class="meta">בתוקף מ-15 בדצמבר 2026</div>
+
+  <div class="summary"><p><b>בקצרה:</b> ל-Volute אין חשבון, שרת, פרסומות, ניתוח נתונים או מעקב. לוח השנה שלך נשאר במכשיר. אם מפעילים את iCloud, הוא מסונכרן דרך מסד הנתונים הפרטי שלך ב-iCloud, שאיננו יכולים לקרוא. המפתח לעולם לא מקבל את הנתונים שלך.</p></div>
+
+  <h2>מי אחראי</h2>
+  <p>Volute נוצר על ידי Utku Çıkmaz, המבורג, גרמניה, <a data-email href="#">utkucikmaz@gmail.com</a> (”אנחנו“).</p>
+
+  <h2>נתונים השמורים במכשיר</h2>
+  <p>האירועים, רגעי החיים, ההגדרות ושעות העבודה שהזנת נשמרים רק במכשיר שלך, באחסון הפרטי של היישום. כך גם הנתונים שהיישום משתף עם הווידג'טים שלו.</p>
+
+  <h2>סנכרון iCloud (אופציונלי)</h2>
+  <p>אם מפעילים סנכרון, האירועים נשמרים ב<b>מסד הנתונים הפרטי</b> של חשבון iCloud שלך באמצעות CloudKit של Apple, וכמה הגדרות באחסון מפתח-ערך של iCloud. הנתונים שייכים לחשבון Apple שלך; איננו יכולים לראות אותם או לגשת אליהם. חלה מדיניות הפרטיות של Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. נתוני בריאות, תמונות ואנשי קשר לעולם אינם מסונכרנים.</p>
+
+  <h2>הרשאות שאפשר לתת</h2>
+  <p>כל הרשאה היא אופציונלית. Volute פועל גם בלעדיהן.</p>
+  <ul>
+    <li><b>לוחות שנה ותזכורות:</b> כדי להציג אירועים ותזכורות על הספירלה ולשמור שינויים שביצעת. הקריאה והכתיבה נעשות במכשיר דרך המערכות של Apple.</li>
+    <li><b>אנשי קשר:</b> רק שמות וימי הולדת, כדי להציג ימי הולדת. הם נשארים במכשיר.</li>
+    <li><b>בריאות של Apple:</b> קריאה בלבד, שינה ואימונים (עם האנרגיה והמרחק), כדי לצייר אותם על הספירלה. Volute לעולם אינו כותב ל״בריאות״, אינו שולח נתוני בריאות לשום מקום, אינו מסנכרן אותם עם iCloud, אינו כולל אותם בגיבויי המכשיר ובקובצי הגיבוי והייצוא שלך, ולעולם אינו משתמש בהם לפרסום או לשיווק.</li>
+    <li><b>מיקום (בזמן השימוש ביישום):</b> כדי לחשב יום ולילה, זריחה ושקיעה ומזג אוויר במקום שבו נמצאים. בשימוש לפי בקשה, לא ברקע.</li>
+    <li><b>תמונות:</b> כדי להציג את התמונות מהיום שבו צופים. הן נקראות במכשיר ולעולם אינן מועלות.</li>
+    <li><b>התראות:</b> לתזכורות ולתוכנית היום. הן מתוזמנות במכשיר; אף שרת לא שולח אותן.</li>
+  </ul>
+
+  <h2>מזג אוויר</h2>
+  <p>מזג האוויר מגיע מ-Apple Weather ‏(WeatherKit), שמקבל את המיקום שלך כדי לענות; חלה מדיניות הפרטיות של Apple. אם Apple Weather אינו זמין, Volute פונה ל-<a href="https://open-meteo.com/">Open-Meteo</a>, שמקבל רק קואורדינטות מעוגלות לכקילומטר אחד וללא מזהה. מזג האוויר מתבקש גם עבור המקום של אירוע בעריכה ושל אירועים בחמשת הימים הקרובים אם הם רחוקים ממך, באותו עיגול ובלי לומר מה האירוע. כשמזג האוויר כבוי, לא נשלחת שום בקשה.</p>
+
+  <h2>מפות, קישורי לוח שנה ותמיכה</h2>
+  <p>חיפוש מקומות וזמן הנסיעה מגיעים מ״מפות״ של Apple, שמקבלות את הטקסט שהוקלד או את נקודת המוצא והיעד; חלה מדיניות הפרטיות של Apple. אם נרשמים לקישור של לוח שנה, Volute מוריד אותו ישירות מאותה כתובת. אם בוחרים לתמוך ב-Volute, התשלום מטופל ב-App Store של Apple; איננו רואים את פרטי התשלום.</p>
+
+  <h2>יומן Google (אופציונלי)</h2>
+  <p>אם מחברים את יומן Google, ההתחברות נעשית ישירות מול Google. Volute מקבל מפתח גישה, שומר אותו בצרור המפתחות של iOS במכשיר ומחליף נתוני לוח שנה ישירות בין המכשיר ל-Google. שום עותק לא מגיע אלינו. אפשר לנתק בהגדרות של Volute או לבטל את הגישה ב-<a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>השימוש וההעברה של מידע המתקבל מממשקי Google על ידי Volute עומדים ב<a href="https://developers.google.com/terms/api-services-user-data-policy">מדיניות נתוני המשתמש של שירותי Google API</a>, כולל דרישות השימוש המוגבל. נתוני Google משמשים רק להצגה ולעריכה של לוח השנה ביישום; הם אינם מועברים לאיש, אינם משמשים לפרסום ואינם נקראים בידי אדם.</p>
+
+  <h2>דוחות קריסה ואבחון</h2>
+  <p>iOS עשוי למסור ליישום דוחות על קריסות ותקיעות (Apple MetricKit). Volute שומר אותם במכשיר, תחת הגדרות › פרטיות. הם מגיעים אלינו רק אם בוחרים לשתף אותם.</p>
+
+  <h2>מה איננו עושים</h2>
+  <ul>
+    <li>בלי חשבון, בלי הרשמה, בלי שרת של המפתח.</li>
+    <li>בלי כלי ניתוח, פרסום או מעקב, ובלי מעקב בין יישומים או אתרים.</li>
+    <li>איננו מוכרים או משתפים מידע אישי.</li>
+  </ul>
+
+  <h2>ילדים</h2>
+  <p>Volute מתאים לכל הגילים ואינו אוסף נתונים מאיש, כולל ילדים.</p>
+
+  <h2>הזכויות שלך ומחיקת הנתונים</h2>
+  <p>מאחר שאין לנו נתונים עליך, אין לנו מה למסור או למחוק. השליטה בידיך: מחיקת היישום מסירה את הנתונים שלו מהמכשיר; נתונים מסונכרנים מסירים בהגדרות iOS › [השם שלך] › iCloud › ניהול שטח האחסון › Volute; את Google מנתקים בהגדרות של Volute. בהתאם למקום המגורים (למשל GDPR באיחוד האירופי) יש לך זכות עיון, תיקון, מחיקה והגשת תלונה לרשות מפקחת; אפשר לפנות אלינו בכל שאלה.</p>
+
+  <h2>שינויים</h2>
+  <p>אם המדיניות תשתנה, הגרסה החדשה תפורסם בעמוד זה עם תאריך חדש.</p>
+</article>
+
+<article data-l="id" lang="id">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Kebijakan Privasi</h1>
+  <div class="meta">Berlaku sejak 15 Desember 2026</div>
+
+  <div class="summary"><p><b>Singkatnya:</b> Volute tidak memiliki akun, server, iklan, analitik, atau pelacakan. Kalender Anda tetap di perangkat Anda. Jika Anda mengaktifkan iCloud, kalender disinkronkan melalui basis data pribadi iCloud Anda sendiri, yang tidak dapat kami baca. Pengembang tidak pernah menerima data Anda.</p></div>
+
+  <h2>Siapa yang bertanggung jawab</h2>
+  <p>Volute dibuat oleh Utku Çıkmaz, Hamburg, Jerman, <a data-email href="#">utkucikmaz@gmail.com</a> (“kami”).</p>
+
+  <h2>Data di perangkat Anda</h2>
+  <p>Acara, momen hidup, pengaturan, dan jam kerja yang Anda masukkan hanya disimpan di perangkat Anda, dalam penyimpanan pribadi app. Hal yang sama berlaku untuk data yang dibagikan app dengan widget-nya.</p>
+
+  <h2>Sinkronisasi iCloud (opsional)</h2>
+  <p>Jika Anda mengaktifkan sinkronisasi, acara Anda disimpan di <b>basis data pribadi</b> akun iCloud Anda sendiri melalui CloudKit dari Apple, dan beberapa pengaturan di penyimpanan kunci-nilai iCloud. Data ini milik Akun Apple Anda; kami tidak dapat melihat atau mengaksesnya. Kebijakan privasi Apple berlaku: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Data kesehatan, foto, dan kontak tidak pernah disinkronkan.</p>
+
+  <h2>Izin yang dapat Anda berikan</h2>
+  <p>Setiap izin bersifat opsional. Volute tetap berfungsi tanpa izin apa pun.</p>
+  <ul>
+    <li><b>Kalender dan Pengingat:</b> untuk menampilkan acara dan pengingat di spiral serta menyimpan perubahan Anda. Dibaca dan ditulis di perangkat melalui sistem Apple.</li>
+    <li><b>Kontak:</b> hanya nama dan ulang tahun, untuk menampilkan ulang tahun. Tetap di perangkat Anda.</li>
+    <li><b>Kesehatan Apple:</b> hanya baca, tidur dan latihan (beserta energi dan jaraknya), untuk digambar di spiral. Volute tidak pernah menulis ke Kesehatan, tidak pernah mengirim data kesehatan ke mana pun, tidak menyinkronkannya ke iCloud, mengecualikannya dari cadangan perangkat serta file cadangan dan ekspor yang Anda buat, dan tidak pernah menggunakannya untuk iklan atau pemasaran.</li>
+    <li><b>Lokasi (saat app digunakan):</b> untuk menghitung siang dan malam, matahari terbit dan terbenam, serta cuaca di tempat Anda. Digunakan saat Anda memintanya, tidak di latar belakang.</li>
+    <li><b>Foto:</b> untuk menampilkan foto pada hari yang Anda lihat. Dibaca di perangkat dan tidak pernah diunggah.</li>
+    <li><b>Pemberitahuan:</b> untuk pengingat dan rencana harian. Dijadwalkan di perangkat Anda; tidak ada server yang mengirimnya.</li>
+  </ul>
+
+  <h2>Cuaca</h2>
+  <p>Cuaca berasal dari Apple Weather (WeatherKit), yang menerima lokasi Anda untuk menjawab; kebijakan privasi Apple berlaku. Jika Apple Weather tidak tersedia, Volute bertanya ke <a href="https://open-meteo.com/">Open-Meteo</a>, yang hanya menerima koordinat yang dibulatkan hingga sekitar 1 km tanpa pengenal. Cuaca juga diminta untuk tempat acara yang sedang Anda sunting dan acara Anda dalam lima hari ke depan jika jauh dari Anda, dengan pembulatan yang sama dan tanpa menyebut acaranya. Jika cuaca dimatikan, tidak ada yang diminta.</p>
+
+  <h2>Peta, tautan kalender, dan dukungan</h2>
+  <p>Pencarian tempat dan waktu tempuh berasal dari Peta Apple, yang menerima teks yang Anda ketik atau titik awal dan tujuan; kebijakan privasi Apple berlaku. Jika Anda berlangganan tautan kalender, Volute mengunduhnya langsung dari alamat itu. Jika Anda memilih mendukung Volute, pembayaran ditangani App Store Apple; kami tidak pernah melihat detail pembayaran Anda.</p>
+
+  <h2>Google Kalender (opsional)</h2>
+  <p>Jika Anda menghubungkan Google Kalender, Anda masuk langsung dengan Google. Volute menerima kunci akses, menyimpannya di Rantai Kunci iOS di perangkat Anda, dan bertukar data kalender langsung antara perangkat dan Google. Tidak ada salinan yang sampai kepada kami. Anda dapat memutuskannya di pengaturan Volute atau mencabut akses di <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Penggunaan dan transfer informasi dari API Google oleh Volute mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy">Kebijakan Data Pengguna Layanan API Google</a>, termasuk persyaratan Penggunaan Terbatas. Data Google hanya digunakan untuk menampilkan dan menyunting kalender Anda di app; tidak ditransfer ke siapa pun, tidak digunakan untuk iklan, dan tidak dibaca manusia.</p>
+
+  <h2>Laporan kerusakan dan diagnostik</h2>
+  <p>iOS dapat memberikan laporan kerusakan dan macet kepada app (Apple MetricKit). Volute menyimpannya di perangkat Anda, di Pengaturan › Privasi. Laporan hanya sampai kepada kami jika Anda sendiri membagikannya.</p>
+
+  <h2>Yang tidak kami lakukan</h2>
+  <ul>
+    <li>Tanpa akun, tanpa pendaftaran, tanpa server pengembang.</li>
+    <li>Tanpa alat analitik, iklan, atau pelacakan, dan tanpa pelacakan antar-app atau situs web.</li>
+    <li>Kami tidak menjual atau membagikan data pribadi.</li>
+  </ul>
+
+  <h2>Anak-anak</h2>
+  <p>Volute cocok untuk segala usia dan tidak mengumpulkan data dari siapa pun, termasuk anak-anak.</p>
+
+  <h2>Hak Anda dan penghapusan data</h2>
+  <p>Karena kami tidak memiliki data tentang Anda, tidak ada yang dapat kami serahkan atau hapus. Anda memegang kendali: hapus app untuk menghilangkan datanya dari perangkat; hapus data yang disinkronkan di Pengaturan iOS › [nama Anda] › iCloud › Kelola Penyimpanan Akun › Volute; putuskan Google di pengaturan Volute. Tergantung tempat tinggal Anda (misalnya GDPR di UE), Anda berhak mengakses, memperbaiki, menghapus, dan mengadu ke otoritas pengawas; hubungi kami jika ada pertanyaan.</p>
+
+  <h2>Perubahan</h2>
+  <p>Jika kebijakan ini berubah, versi baru akan diterbitkan di halaman ini dengan tanggal baru.</p>
+</article>
+
+<article data-l="it" lang="it">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Informativa sulla privacy</h1>
+  <div class="meta">In vigore dal 15 dicembre 2026</div>
+
+  <div class="summary"><p><b>In breve:</b> Volute non ha account, server, pubblicità, analisi né tracciamento. Il tuo calendario resta sul tuo dispositivo. Se attivi iCloud, si sincronizza tramite il tuo database privato di iCloud, che non possiamo leggere. Lo sviluppatore non riceve mai i tuoi dati.</p></div>
+
+  <h2>Chi è responsabile</h2>
+  <p>Volute è realizzata da Utku Çıkmaz, Amburgo, Germania, <a data-email href="#">utkucikmaz@gmail.com</a> («noi»).</p>
+
+  <h2>Dati salvati sul dispositivo</h2>
+  <p>Gli eventi, i momenti di vita, le impostazioni e gli orari che inserisci sono salvati solo sul tuo dispositivo, nello spazio privato dell'app. Lo stesso vale per i dati che l'app condivide con i suoi widget.</p>
+
+  <h2>Sincronizzazione iCloud (facoltativa)</h2>
+  <p>Se attivi la sincronizzazione, i tuoi eventi sono salvati nel <b>database privato</b> del tuo account iCloud tramite CloudKit di Apple, e alcune impostazioni nell'archivio chiave-valore di iCloud. Questi dati appartengono al tuo account Apple; non possiamo vederli né accedervi. Si applica l'informativa di Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Dati sanitari, foto e contatti non vengono mai sincronizzati.</p>
+
+  <h2>Permessi che puoi concedere</h2>
+  <p>Ogni permesso è facoltativo. Volute funziona anche senza.</p>
+  <ul>
+    <li><b>Calendari e Promemoria:</b> per mostrare eventi e promemoria sulla spirale e salvare le modifiche che fai. Letti e scritti sul dispositivo tramite i sistemi di Apple.</li>
+    <li><b>Contatti:</b> solo nomi e compleanni, per mostrare i compleanni. Restano sul dispositivo.</li>
+    <li><b>Apple Health (Salute):</b> sola lettura, sonno e allenamenti (con energia e distanza), per disegnarli sulla spirale. Volute non scrive mai in Salute, non invia mai dati sanitari a nessuno, non li sincronizza con iCloud, li esclude dai backup del dispositivo e dai file di backup ed esportazione che crei, e non li usa mai per pubblicità o marketing.</li>
+    <li><b>Posizione (mentre usi l'app):</b> per calcolare giorno e notte, alba e tramonto, e il meteo dove ti trovi. Usata quando lo chiedi, non in background.</li>
+    <li><b>Foto:</b> per mostrare le foto del giorno che stai guardando. Vengono lette sul dispositivo e mai caricate.</li>
+    <li><b>Notifiche:</b> per i promemoria e il piano del giorno. Sono programmate sul dispositivo; nessun server le invia.</li>
+  </ul>
+
+  <h2>Meteo</h2>
+  <p>Il meteo proviene da Apple Weather (WeatherKit), che riceve la tua posizione per rispondere; si applica l'informativa di Apple. Se Apple Weather non è disponibile, Volute interroga <a href="https://open-meteo.com/">Open-Meteo</a>, che riceve solo coordinate arrotondate a circa 1 km e nessun identificativo. Il meteo viene richiesto anche per il luogo di un evento che stai modificando e per gli eventi dei prossimi cinque giorni se sono lontani da te, arrotondato allo stesso modo e senza dire di quale evento si tratta. Con il meteo disattivato non viene richiesto nulla.</p>
+
+  <h2>Mappe, link di calendario e sostegno</h2>
+  <p>La ricerca dei luoghi e i tempi di percorrenza provengono da Mappe di Apple, che riceve il testo che scrivi oppure partenza e destinazione; si applica l'informativa di Apple. Se ti iscrivi a un link di calendario, Volute lo scarica direttamente da quell'indirizzo. Se scegli di sostenere Volute, il pagamento è gestito dall'App Store di Apple; non vediamo mai i tuoi dati di pagamento.</p>
+
+  <h2>Google Calendar (facoltativo)</h2>
+  <p>Se colleghi Google Calendar, accedi direttamente con Google. Volute riceve una chiave di accesso, la conserva nel portachiavi di iOS sul dispositivo e scambia i dati del calendario direttamente tra il dispositivo e Google. A noi non arriva alcuna copia. Puoi scollegarlo nelle impostazioni di Volute o revocare l'accesso su <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>L'uso e il trasferimento da parte di Volute delle informazioni ricevute dalle API di Google rispettano le <a href="https://developers.google.com/terms/api-services-user-data-policy">norme sui dati utente dei servizi API di Google</a>, inclusi i requisiti di uso limitato. I dati di Google servono solo a mostrare e modificare il calendario nell'app; non vengono trasferiti a nessuno, non sono usati per pubblicità e nessuna persona li legge.</p>
+
+  <h2>Segnalazioni di arresto e diagnostica</h2>
+  <p>iOS può consegnare all'app segnalazioni di arresti e blocchi (MetricKit di Apple). Volute le conserva sul dispositivo, in Impostazioni › Privacy. Ci arrivano solo se scegli tu di condividerle.</p>
+
+  <h2>Cosa non facciamo</h2>
+  <ul>
+    <li>Nessun account, nessuna registrazione, nessun server dello sviluppatore.</li>
+    <li>Nessuno strumento di analisi, pubblicità o tracciamento, e nessun tracciamento tra app o siti.</li>
+    <li>Non vendiamo né condividiamo dati personali.</li>
+  </ul>
+
+  <h2>Minori</h2>
+  <p>Volute è adatta a tutte le età e non raccoglie dati da nessuno, minori compresi.</p>
+
+  <h2>I tuoi diritti e la cancellazione dei dati</h2>
+  <p>Poiché non abbiamo dati su di te, non c'è nulla che possiamo consegnare o cancellare. Il controllo è tuo: elimina l'app per cancellarne i dati dal dispositivo; elimina i dati sincronizzati in Impostazioni di iOS › [il tuo nome] › iCloud › Gestisci spazio account › Volute; scollega Google nelle impostazioni di Volute. A seconda di dove vivi (ad esempio il GDPR nell'UE) hai diritto di accesso, rettifica, cancellazione e reclamo a un'autorità di controllo; scrivici per qualsiasi domanda.</p>
+
+  <h2>Modifiche</h2>
+  <p>Se questa informativa cambia, la nuova versione sarà pubblicata in questa pagina con una nuova data.</p>
+</article>
+
+<article data-l="ko" lang="ko">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>개인정보 처리방침</h1>
+  <div class="meta">2026년 12월 15일부터 시행</div>
+
+  <div class="summary"><p><b>요약:</b> Volute에는 계정, 서버, 광고, 분석, 추적이 없습니다. 캘린더는 기기에 남습니다. iCloud를 켜면 사용자 본인의 비공개 iCloud 데이터베이스를 통해 동기화되며, 저희는 이를 읽을 수 없습니다. 개발자는 사용자의 데이터를 절대 받지 않습니다.</p></div>
+
+  <h2>책임자</h2>
+  <p>Volute는 Utku Çıkmaz(독일 함부르크, <a data-email href="#">utkucikmaz@gmail.com</a>, 이하 ‘저희’)가 만듭니다.</p>
+
+  <h2>기기에 저장되는 데이터</h2>
+  <p>입력한 일정, 삶의 순간, 설정, 근무 시간은 기기의 앱 전용 저장 공간에만 저장됩니다. 앱이 위젯과 공유하는 데이터도 마찬가지입니다.</p>
+
+  <h2>iCloud 동기화(선택 사항)</h2>
+  <p>동기화를 켜면 일정은 Apple의 CloudKit을 통해 본인 iCloud 계정의 <b>비공개 데이터베이스</b>에, 일부 설정은 iCloud 키-값 저장소에 저장됩니다. 이 데이터는 사용자의 Apple 계정에 속하며 저희는 보거나 접근할 수 없습니다. Apple의 개인정보 처리방침이 적용됩니다: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. 건강 데이터, 사진, 연락처는 절대 동기화되지 않습니다.</p>
+
+  <h2>허용할 수 있는 권한</h2>
+  <p>모든 권한은 선택 사항입니다. 권한이 없어도 Volute를 사용할 수 있습니다.</p>
+  <ul>
+    <li><b>캘린더 및 미리 알림:</b> 일정과 미리 알림을 나선에 표시하고 변경 사항을 저장합니다. Apple 시스템을 통해 기기에서 읽고 씁니다.</li>
+    <li><b>연락처:</b> 생일을 표시하기 위해 이름과 생일만 사용합니다. 기기에 남습니다.</li>
+    <li><b>Apple 건강:</b> 읽기 전용입니다. 수면과 운동(에너지와 거리 포함)을 나선에 그립니다. Volute는 건강 앱에 쓰지 않고, 건강 데이터를 어디에도 보내지 않으며, iCloud와 동기화하지 않고, 기기 백업과 사용자가 만드는 백업 및 내보내기 파일에서 제외하며, 광고나 마케팅에 절대 사용하지 않습니다.</li>
+    <li><b>위치(앱 사용 중):</b> 현재 위치의 낮과 밤, 일출과 일몰, 날씨를 계산합니다. 요청할 때만 사용하며 백그라운드에서는 사용하지 않습니다.</li>
+    <li><b>사진:</b> 보고 있는 날의 사진을 표시합니다. 기기에서 읽으며 절대 업로드하지 않습니다.</li>
+    <li><b>알림:</b> 일정 알림과 하루 계획에 사용합니다. 기기에서 예약되며 서버가 보내지 않습니다.</li>
+  </ul>
+
+  <h2>날씨</h2>
+  <p>날씨는 Apple Weather(WeatherKit)에서 제공하며, 응답을 위해 위치를 받습니다. Apple의 개인정보 처리방침이 적용됩니다. Apple Weather를 사용할 수 없으면 Volute는 <a href="https://open-meteo.com/">Open-Meteo</a>에 요청하며, 약 1km로 반올림한 좌표만 전달되고 식별자는 없습니다. 편집 중인 일정의 장소와 앞으로 5일 이내의 일정이 멀리 있을 때에도 같은 방식으로 반올림해, 어떤 일정인지 알리지 않고 날씨를 요청합니다. 날씨를 끄면 아무것도 요청하지 않습니다.</p>
+
+  <h2>지도, 캘린더 링크, 후원</h2>
+  <p>장소 검색과 이동 시간은 Apple 지도에서 제공하며, 입력한 텍스트 또는 출발지와 목적지를 받습니다. Apple의 개인정보 처리방침이 적용됩니다. 캘린더 링크를 구독하면 Volute가 해당 주소에서 직접 내려받습니다. Volute를 후원하기로 하면 결제는 Apple의 App Store가 처리하며 저희는 결제 정보를 절대 볼 수 없습니다.</p>
+
+  <h2>Google 캘린더(선택 사항)</h2>
+  <p>Google 캘린더를 연결하면 Google에 직접 로그인합니다. Volute는 접근 키를 받아 기기의 iOS 키체인에 보관하고, 기기와 Google 사이에서 캘린더 데이터를 직접 주고받습니다. 저희에게는 사본이 오지 않습니다. Volute 설정에서 연결을 끊거나 <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>에서 접근 권한을 취소할 수 있습니다.</p>
+  <p>Volute가 Google API에서 받은 정보를 사용하고 전송하는 방식은 제한적 사용 요건을 포함한 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다. Google 데이터는 앱에서 캘린더를 표시하고 편집하는 데만 사용되며, 누구에게도 전송되지 않고 광고에 사용되지 않으며 사람이 읽지 않습니다.</p>
+
+  <h2>충돌 및 진단 보고서</h2>
+  <p>iOS가 충돌 및 멈춤 보고서를 앱에 전달할 수 있습니다(Apple MetricKit). Volute는 이를 기기의 설정 › 개인정보 보호에 보관합니다. 사용자가 직접 공유할 때만 저희에게 전달됩니다.</p>
+
+  <h2>저희가 하지 않는 일</h2>
+  <ul>
+    <li>계정, 가입, 개발자 서버가 없습니다.</li>
+    <li>분석, 광고, 추적 도구가 없으며 앱이나 웹사이트 간 추적도 없습니다.</li>
+    <li>개인정보를 판매하거나 공유하지 않습니다.</li>
+  </ul>
+
+  <h2>아동</h2>
+  <p>Volute는 모든 연령에 적합하며 아동을 포함해 누구의 데이터도 수집하지 않습니다.</p>
+
+  <h2>사용자의 권리와 데이터 삭제</h2>
+  <p>저희는 사용자에 대한 데이터를 보유하지 않으므로 제공하거나 삭제할 것이 없습니다. 통제권은 사용자에게 있습니다. 앱을 삭제하면 기기에서 데이터가 제거되고, 동기화된 데이터는 iOS 설정 › [사용자 이름] › iCloud › 계정 저장 공간 관리 › Volute에서 제거하며, Google은 Volute 설정에서 연결을 끊을 수 있습니다. 거주 지역(예: EU의 GDPR)에 따라 열람, 정정, 삭제 및 감독 기관에 대한 불만 제기 권리가 있습니다. 궁금한 점은 문의해 주세요.</p>
+
+  <h2>변경</h2>
+  <p>이 방침이 바뀌면 새 버전을 새 날짜와 함께 이 페이지에 게시합니다.</p>
+</article>
+
+<article data-l="nb" lang="nb">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Personvernerklæring</h1>
+  <div class="meta">Gjelder fra 15. desember 2026</div>
+
+  <div class="summary"><p><b>Kort sagt:</b> Volute har ingen konto, ingen server, ingen reklame, ingen analyse og ingen sporing. Kalenderen din blir på enheten din. Slår du på iCloud, synkroniseres den via din egen private iCloud-database, som vi ikke kan lese. Utvikleren mottar aldri dataene dine.</p></div>
+
+  <h2>Hvem er ansvarlig</h2>
+  <p>Volute er laget av Utku Çıkmaz, Hamburg, Tyskland, <a data-email href="#">utkucikmaz@gmail.com</a> («vi»).</p>
+
+  <h2>Data på enheten din</h2>
+  <p>Hendelsene, livsøyeblikkene, innstillingene og arbeidstidene du legger inn, lagres bare på enheten din, i appens private lager. Det samme gjelder dataene appen deler med widgetene sine.</p>
+
+  <h2>iCloud-synkronisering (valgfritt)</h2>
+  <p>Slår du på synkronisering, lagres hendelsene dine i den <b>private databasen</b> i din egen iCloud-konto via Apples CloudKit, og noen få innstillinger i iClouds nøkkel-verdi-lager. Dataene tilhører Apple-kontoen din; vi kan verken se dem eller få tilgang. Apples personvernerklæring gjelder: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Helsedata, bilder og kontakter synkroniseres aldri.</p>
+
+  <h2>Tillatelser du kan gi</h2>
+  <p>Alle tillatelser er valgfrie. Volute fungerer uten dem.</p>
+  <ul>
+    <li><b>Kalendere og Påminnelser:</b> for å vise hendelser og påminnelser på spiralen og lagre endringene du gjør. Leses og skrives på enheten via Apples systemer.</li>
+    <li><b>Kontakter:</b> bare navn og bursdager, for å vise bursdager. De blir på enheten din.</li>
+    <li><b>Apple Helse:</b> bare lesing, søvn og treningsøkter (med energi og distanse), for å tegne dem på spiralen. Volute skriver aldri til Helse, sender aldri helsedata noe sted, synkroniserer dem ikke med iCloud, holder dem utenfor enhetens sikkerhetskopier og utenfor backup- og eksportfilene du lager, og bruker dem aldri til reklame eller markedsføring.</li>
+    <li><b>Posisjon (mens appen er i bruk):</b> for å beregne dag og natt, soloppgang og solnedgang og været der du er. Brukes når du ber om det, ikke i bakgrunnen.</li>
+    <li><b>Bilder:</b> for å vise bildene fra dagen du ser på. De leses på enheten og lastes aldri opp.</li>
+    <li><b>Varslinger:</b> for påminnelser og dagens plan. De planlegges på enheten din; ingen server sender dem.</li>
+  </ul>
+
+  <h2>Vær</h2>
+  <p>Været kommer fra Apple Weather (WeatherKit), som mottar posisjonen din for å svare; Apples personvernerklæring gjelder. Er ikke Apple Weather tilgjengelig, spør Volute <a href="https://open-meteo.com/">Open-Meteo</a>, som bare mottar koordinater avrundet til omtrent 1 km og ingen identifikator. Været hentes også for stedet til en hendelse du redigerer, og for hendelsene dine de neste fem dagene hvis de er langt fra deg, avrundet på samme måte og uten å si hvilken hendelse det er. Er været slått av, hentes ingenting.</p>
+
+  <h2>Kart, kalenderlenker og støtte</h2>
+  <p>Stedssøk og kjøretid kommer fra Apple Kart, som mottar teksten du skriver, eller start og mål; Apples personvernerklæring gjelder. Abonnerer du på en kalenderlenke, laster Volute den ned direkte fra den adressen. Velger du å støtte Volute, håndteres betalingen av Apples App Store; vi ser aldri betalingsopplysningene dine.</p>
+
+  <h2>Google Kalender (valgfritt)</h2>
+  <p>Kobler du til Google Kalender, logger du på direkte hos Google. Volute mottar en tilgangsnøkkel, oppbevarer den i iOS-nøkkelringen på enheten og utveksler kalenderdata direkte mellom enheten og Google. Vi får ingen kopi. Du kan koble fra i innstillingene i Volute eller trekke tilbake tilgangen på <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Volutes bruk og overføring av informasjon fra Googles API-er følger <a href="https://developers.google.com/terms/api-services-user-data-policy">Googles retningslinjer for brukerdata i API-tjenester</a>, inkludert kravene om begrenset bruk. Google-data brukes bare til å vise og redigere kalenderen din i appen; de overføres ikke til noen, brukes ikke til reklame og leses ikke av mennesker.</p>
+
+  <h2>Krasj- og diagnoserapporter</h2>
+  <p>iOS kan gi appen rapporter om krasj og frys (Apple MetricKit). Volute oppbevarer dem på enheten, under Innstillinger › Personvern. Vi får dem bare hvis du selv velger å dele dem.</p>
+
+  <h2>Dette gjør vi ikke</h2>
+  <ul>
+    <li>Ingen konto, ingen registrering, ingen utviklerserver.</li>
+    <li>Ingen verktøy for analyse, reklame eller sporing, og ingen sporing på tvers av apper eller nettsteder.</li>
+    <li>Vi selger eller deler ikke personopplysninger.</li>
+  </ul>
+
+  <h2>Barn</h2>
+  <p>Volute passer for alle aldre og samler ikke inn data fra noen, heller ikke barn.</p>
+
+  <h2>Rettighetene dine og sletting av data</h2>
+  <p>Siden vi ikke har data om deg, er det ingenting vi kan utlevere eller slette. Du har kontrollen: slett appen for å fjerne dataene fra enheten; fjern synkroniserte data i iOS-innstillinger › [navnet ditt] › iCloud › Administrer kontolagring › Volute; koble fra Google i innstillingene i Volute. Avhengig av hvor du bor (for eksempel GDPR i EU/EØS) har du rett til innsyn, retting, sletting og å klage til en tilsynsmyndighet; kontakt oss med spørsmål.</p>
+
+  <h2>Endringer</h2>
+  <p>Hvis erklæringen endres, publiseres den nye versjonen på denne siden med ny dato.</p>
+</article>
+
+<article data-l="nl" lang="nl">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Privacybeleid</h1>
+  <div class="meta">Geldig vanaf 15 december 2026</div>
+
+  <div class="summary"><p><b>Kort gezegd:</b> Volute heeft geen account, geen server, geen reclame, geen analyse en geen tracking. Je agenda blijft op je apparaat. Zet je iCloud aan, dan synchroniseert die via je eigen privédatabase in iCloud, die wij niet kunnen lezen. De ontwikkelaar ontvangt je gegevens nooit.</p></div>
+
+  <h2>Wie is verantwoordelijk</h2>
+  <p>Volute is gemaakt door Utku Çıkmaz, Hamburg, Duitsland, <a data-email href="#">utkucikmaz@gmail.com</a> (‘wij’).</p>
+
+  <h2>Gegevens op je apparaat</h2>
+  <p>De gebeurtenissen, levensmomenten, instellingen en werktijden die je invoert, staan alleen op je apparaat, in de privéopslag van de app. Dat geldt ook voor de gegevens die de app met zijn widgets deelt.</p>
+
+  <h2>iCloud-synchronisatie (optioneel)</h2>
+  <p>Zet je synchronisatie aan, dan staan je gebeurtenissen in de <b>privédatabase</b> van je eigen iCloud-account via CloudKit van Apple, en enkele instellingen in de sleutel-waardeopslag van iCloud. Deze gegevens horen bij jouw Apple-account; wij kunnen ze niet zien of openen. Het privacybeleid van Apple is van toepassing: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Gezondheidsgegevens, foto's en contacten worden nooit gesynchroniseerd.</p>
+
+  <h2>Toestemmingen die je kunt geven</h2>
+  <p>Elke toestemming is optioneel. Volute werkt ook zonder.</p>
+  <ul>
+    <li><b>Agenda's en Herinneringen:</b> om je gebeurtenissen en herinneringen op de spiraal te tonen en je wijzigingen te bewaren. Gelezen en geschreven op je apparaat via de systemen van Apple.</li>
+    <li><b>Contacten:</b> alleen namen en verjaardagen, om verjaardagen te tonen. Ze blijven op je apparaat.</li>
+    <li><b>Apple Health (Gezondheid):</b> alleen lezen, slaap en trainingen (met energie en afstand), om ze op de spiraal te tekenen. Volute schrijft nooit in Gezondheid, stuurt gezondheidsgegevens nergens heen, synchroniseert ze niet met iCloud, houdt ze buiten reservekopieën van het apparaat en buiten de back-up- en exportbestanden die je maakt, en gebruikt ze nooit voor reclame of marketing.</li>
+    <li><b>Locatie (tijdens gebruik van de app):</b> om dag en nacht, zonsopkomst en zonsondergang en het weer op jouw plek te berekenen. Alleen als je erom vraagt, niet op de achtergrond.</li>
+    <li><b>Foto's:</b> om de foto's te tonen van de dag die je bekijkt. Ze worden op je apparaat gelezen en nooit geüpload.</li>
+    <li><b>Meldingen:</b> voor herinneringen en het dagplan. Ze worden op je apparaat gepland; er is geen server die ze verstuurt.</li>
+  </ul>
+
+  <h2>Weer</h2>
+  <p>Het weer komt van Apple Weather (WeatherKit), dat je locatie ontvangt om te antwoorden; het privacybeleid van Apple is van toepassing. Is Apple Weather niet beschikbaar, dan vraagt Volute het aan <a href="https://open-meteo.com/">Open-Meteo</a>, dat alleen coördinaten ontvangt die op ongeveer 1 km zijn afgerond, zonder kenmerk. Het weer wordt ook opgevraagd voor de plaats van een gebeurtenis die je bewerkt en van je gebeurtenissen in de komende vijf dagen als die ver van je zijn, op dezelfde manier afgerond en zonder te zeggen om welke gebeurtenis het gaat. Staat het weer uit, dan wordt niets opgevraagd.</p>
+
+  <h2>Kaarten, agendalinks en steun</h2>
+  <p>Het zoeken van plaatsen en de reistijd komen van Apple Kaarten, dat de tekst ontvangt die je typt of het vertrekpunt en de bestemming; het privacybeleid van Apple is van toepassing. Abonneer je je op een agendalink, dan downloadt Volute die rechtstreeks van dat adres. Kies je ervoor Volute te steunen, dan loopt de betaling via de App Store van Apple; wij zien je betaalgegevens nooit.</p>
+
+  <h2>Google Agenda (optioneel)</h2>
+  <p>Koppel je Google Agenda, dan log je rechtstreeks bij Google in. Volute ontvangt een toegangssleutel, bewaart die in de iOS-sleutelhanger op je apparaat en wisselt agendagegevens rechtstreeks uit tussen je apparaat en Google. Wij krijgen geen kopie. Je kunt de koppeling verbreken in de instellingen van Volute of de toegang intrekken op <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Het gebruik en de overdracht door Volute van informatie uit Google API's voldoen aan het <a href="https://developers.google.com/terms/api-services-user-data-policy">gebruikersgegevensbeleid van Google API Services</a>, inclusief de eisen voor beperkt gebruik. Google-gegevens worden alleen gebruikt om je agenda in de app te tonen en te bewerken; ze gaan naar niemand anders, worden niet voor reclame gebruikt en niet door mensen gelezen.</p>
+
+  <h2>Crash- en diagnoserapporten</h2>
+  <p>iOS kan crash- en vastlooprapporten aan de app geven (Apple MetricKit). Volute bewaart ze op je apparaat, in Instellingen › Privacy. Wij krijgen ze alleen als je ze zelf deelt.</p>
+
+  <h2>Wat we niet doen</h2>
+  <ul>
+    <li>Geen account, geen registratie, geen server van de ontwikkelaar.</li>
+    <li>Geen hulpmiddelen voor analyse, reclame of tracking, en geen tracking tussen apps of websites.</li>
+    <li>We verkopen en delen geen persoonsgegevens.</li>
+  </ul>
+
+  <h2>Kinderen</h2>
+  <p>Volute is geschikt voor alle leeftijden en verzamelt van niemand gegevens, ook niet van kinderen.</p>
+
+  <h2>Je rechten en je gegevens verwijderen</h2>
+  <p>Omdat we geen gegevens over je hebben, valt er voor ons niets te overhandigen of te verwijderen. Jij houdt de controle: verwijder de app om de gegevens van het apparaat te wissen; verwijder gesynchroniseerde gegevens in iOS-instellingen › [je naam] › iCloud › Beheer accountopslag › Volute; ontkoppel Google in de instellingen van Volute. Afhankelijk van waar je woont (bijvoorbeeld de AVG in de EU) heb je recht op inzage, correctie, verwijdering en een klacht bij een toezichthouder; neem bij vragen contact op.</p>
+
+  <h2>Wijzigingen</h2>
+  <p>Als dit beleid verandert, verschijnt de nieuwe versie op deze pagina met een nieuwe datum.</p>
+</article>
+
+<article data-l="pl" lang="pl">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Polityka prywatności</h1>
+  <div class="meta">Obowiązuje od 15 grudnia 2026</div>
+
+  <div class="summary"><p><b>W skrócie:</b> Volute nie ma kont, serwera, reklam, analityki ani śledzenia. Twój kalendarz zostaje na urządzeniu. Jeśli włączysz iCloud, synchronizuje się przez Twoją własną prywatną bazę danych iCloud, której nie możemy odczytać. Twórca nigdy nie otrzymuje Twoich danych.</p></div>
+
+  <h2>Kto odpowiada</h2>
+  <p>Twórcą Volute jest Utku Çıkmaz, Hamburg, Niemcy, <a data-email href="#">utkucikmaz@gmail.com</a> („my”).</p>
+
+  <h2>Dane na urządzeniu</h2>
+  <p>Wydarzenia, chwile z życia, ustawienia i godziny pracy, które wpisujesz, są przechowywane tylko na Twoim urządzeniu, w prywatnej pamięci aplikacji. To samo dotyczy danych udostępnianych widżetom.</p>
+
+  <h2>Synchronizacja iCloud (opcjonalna)</h2>
+  <p>Jeśli włączysz synchronizację, wydarzenia są zapisywane w <b>prywatnej bazie danych</b> Twojego konta iCloud przez CloudKit firmy Apple, a kilka ustawień w magazynie klucz-wartość iCloud. Dane te należą do Twojego konta Apple; nie możemy ich zobaczyć ani uzyskać do nich dostępu. Obowiązuje polityka prywatności Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Dane zdrowotne, zdjęcia i kontakty nigdy nie są synchronizowane.</p>
+
+  <h2>Uprawnienia, których możesz udzielić</h2>
+  <p>Każde uprawnienie jest opcjonalne. Volute działa bez nich.</p>
+  <ul>
+    <li><b>Kalendarze i Przypomnienia:</b> aby pokazać wydarzenia i przypomnienia na spirali oraz zapisać Twoje zmiany. Odczyt i zapis odbywają się na urządzeniu przez systemy Apple.</li>
+    <li><b>Kontakty:</b> tylko imiona i daty urodzin, aby pokazać urodziny. Pozostają na urządzeniu.</li>
+    <li><b>Apple Health (Zdrowie):</b> tylko odczyt, sen i treningi (z energią i dystansem), aby narysować je na spirali. Volute nigdy nie zapisuje w Zdrowiu, nigdzie nie wysyła danych zdrowotnych, nie synchronizuje ich z iCloud, nie umieszcza ich w kopiach urządzenia ani w tworzonych przez Ciebie plikach kopii i eksportu i nigdy nie używa ich do reklamy ani marketingu.</li>
+    <li><b>Położenie (podczas używania aplikacji):</b> aby obliczyć dzień i noc, wschód i zachód słońca oraz pogodę tam, gdzie jesteś. Używane na Twoją prośbę, nie w tle.</li>
+    <li><b>Zdjęcia:</b> aby pokazać zdjęcia z oglądanego dnia. Są odczytywane na urządzeniu i nigdy nie są wysyłane.</li>
+    <li><b>Powiadomienia:</b> do przypomnień i planu dnia. Są planowane na urządzeniu; nie wysyła ich żaden serwer.</li>
+  </ul>
+
+  <h2>Pogoda</h2>
+  <p>Pogoda pochodzi z Apple Weather (WeatherKit), które otrzymuje Twoje położenie, aby odpowiedzieć; obowiązuje polityka prywatności Apple. Gdy Apple Weather jest niedostępne, Volute pyta <a href="https://open-meteo.com/">Open-Meteo</a>, które otrzymuje tylko współrzędne zaokrąglone do około 1 km i żadnego identyfikatora. Pogoda jest też pobierana dla miejsca edytowanego wydarzenia oraz wydarzeń z najbliższych pięciu dni, jeśli są daleko od Ciebie, z takim samym zaokrągleniem i bez informacji, o jakie wydarzenie chodzi. Przy wyłączonej pogodzie nic nie jest pobierane.</p>
+
+  <h2>Mapy, linki kalendarzy i wsparcie</h2>
+  <p>Wyszukiwanie miejsc i czas przejazdu pochodzą z Map Apple, które otrzymują wpisywany tekst albo początek i cel trasy; obowiązuje polityka prywatności Apple. Jeśli subskrybujesz link kalendarza, Volute pobiera go bezpośrednio z tego adresu. Jeśli zechcesz wesprzeć Volute, płatność obsługuje App Store firmy Apple; nigdy nie widzimy Twoich danych płatniczych.</p>
+
+  <h2>Kalendarz Google (opcjonalny)</h2>
+  <p>Jeśli połączysz Kalendarz Google, logujesz się bezpośrednio w Google. Volute otrzymuje klucz dostępu, przechowuje go w pęku kluczy iOS na urządzeniu i wymienia dane kalendarza bezpośrednio między urządzeniem a Google. Nie dostajemy żadnej kopii. Możesz rozłączyć konto w ustawieniach Volute lub cofnąć dostęp na <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Wykorzystanie i przekazywanie przez Volute informacji z interfejsów API Google jest zgodne z <a href="https://developers.google.com/terms/api-services-user-data-policy">zasadami dotyczącymi danych użytkownika usług API Google</a>, w tym z wymogami ograniczonego użycia. Dane Google służą wyłącznie do pokazywania i edycji kalendarza w aplikacji; nie są nikomu przekazywane, nie służą do reklamy i nie czytają ich ludzie.</p>
+
+  <h2>Raporty o awariach i diagnostyka</h2>
+  <p>iOS może przekazać aplikacji raporty o awariach i zawieszeniach (Apple MetricKit). Volute przechowuje je na urządzeniu, w Ustawienia › Prywatność. Trafiają do nas tylko wtedy, gdy zdecydujesz się je udostępnić.</p>
+
+  <h2>Czego nie robimy</h2>
+  <ul>
+    <li>Żadnych kont, rejestracji ani serwera twórcy.</li>
+    <li>Żadnych narzędzi analitycznych, reklamowych ani śledzących i żadnego śledzenia między aplikacjami czy stronami.</li>
+    <li>Nie sprzedajemy ani nie udostępniamy danych osobowych.</li>
+  </ul>
+
+  <h2>Dzieci</h2>
+  <p>Volute jest odpowiednie dla każdego wieku i nie zbiera danych od nikogo, także od dzieci.</p>
+
+  <h2>Twoje prawa i usuwanie danych</h2>
+  <p>Ponieważ nie mamy danych o Tobie, nie mamy czego wydać ani usunąć. Ty decydujesz: usuń aplikację, aby skasować jej dane z urządzenia; usuń zsynchronizowane dane w Ustawieniach iOS › [Twoje imię] › iCloud › Zarządzaj pamięcią konta › Volute; odłącz Google w ustawieniach Volute. Zależnie od miejsca zamieszkania (np. RODO w UE) masz prawo dostępu, sprostowania, usunięcia i skargi do organu nadzorczego; napisz do nas z każdym pytaniem.</p>
+
+  <h2>Zmiany</h2>
+  <p>Jeśli ta polityka się zmieni, nowa wersja pojawi się na tej stronie z nową datą.</p>
+</article>
+
+<article data-l="pt" lang="pt">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Política de Privacidade</h1>
+  <div class="meta">Em vigor desde 15 de dezembro de 2026</div>
+
+  <div class="summary"><p><b>Em resumo:</b> o Volute não tem conta, servidor, anúncios, análises nem rastreamento. O seu calendário fica no seu dispositivo. Se você ativar o iCloud, ele é sincronizado pelo seu próprio banco de dados privado do iCloud, que não podemos ler. O desenvolvedor nunca recebe os seus dados.</p></div>
+
+  <h2>Quem é responsável</h2>
+  <p>O Volute é feito por Utku Çıkmaz, Hamburgo, Alemanha, <a data-email href="#">utkucikmaz@gmail.com</a> (“nós”).</p>
+
+  <h2>Dados guardados no seu dispositivo</h2>
+  <p>Os eventos, momentos de vida, configurações e horários que você insere ficam guardados apenas no seu dispositivo, no armazenamento privado do app. O mesmo vale para os dados que o app compartilha com os seus widgets.</p>
+
+  <h2>Sincronização com o iCloud (opcional)</h2>
+  <p>Se você ativar a sincronização, os eventos ficam no <b>banco de dados privado</b> da sua própria conta do iCloud, por meio do CloudKit da Apple, e algumas configurações no armazenamento de chaves e valores do iCloud. Esses dados pertencem à sua conta Apple; não podemos vê-los nem acessá-los. Aplica-se a política de privacidade da Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Dados de saúde, fotos e contatos nunca são sincronizados.</p>
+
+  <h2>Permissões que você pode conceder</h2>
+  <p>Todas as permissões são opcionais. O Volute funciona sem nenhuma delas.</p>
+  <ul>
+    <li><b>Calendários e Lembretes:</b> para mostrar seus eventos e lembretes na espiral e salvar as alterações que você fizer. Lidos e gravados no dispositivo pelos sistemas da Apple.</li>
+    <li><b>Contatos:</b> apenas nomes e aniversários, para mostrar os aniversários. Ficam no seu dispositivo.</li>
+    <li><b>Apple Saúde:</b> somente leitura, sono e treinos (com energia e distância), para desenhá-los na espiral. O Volute nunca grava no Saúde, nunca envia dados de saúde a lugar nenhum, não os sincroniza com o iCloud, deixa-os fora dos backups do dispositivo e dos arquivos de backup e exportação que você cria, e nunca os usa para publicidade ou marketing.</li>
+    <li><b>Localização (durante o uso do app):</b> para calcular o dia e a noite, o nascer e o pôr do sol, e o clima onde você está. Usada quando você pede, não em segundo plano.</li>
+    <li><b>Fotos:</b> para mostrar as fotos do dia que você está vendo. São lidas no dispositivo e nunca enviadas.</li>
+    <li><b>Notificações:</b> para os lembretes e o plano do dia. São programadas no seu dispositivo; nenhum servidor as envia.</li>
+  </ul>
+
+  <h2>Clima</h2>
+  <p>O clima vem do Apple Weather (WeatherKit), que recebe a sua localização para responder; aplica-se a política de privacidade da Apple. Se o Apple Weather não estiver disponível, o Volute consulta o <a href="https://open-meteo.com/">Open-Meteo</a>, que recebe apenas coordenadas arredondadas a cerca de 1 km, sem identificador. O clima também é consultado para o local de um evento que você está editando e para os eventos dos próximos cinco dias, se forem longe de você, com o mesmo arredondamento e sem dizer qual é o evento. Com o clima desativado, nada é consultado.</p>
+
+  <h2>Mapas, links de calendário e apoio</h2>
+  <p>A busca de lugares e o tempo de trajeto vêm do Mapas da Apple, que recebe o texto que você digita ou a origem e o destino; aplica-se a política de privacidade da Apple. Se você assinar um link de calendário, o Volute o baixa diretamente desse endereço. Se decidir apoiar o Volute, o pagamento é processado pela App Store da Apple; nunca vemos os seus dados de pagamento.</p>
+
+  <h2>Google Agenda (opcional)</h2>
+  <p>Se você conectar o Google Agenda, o login é feito diretamente com o Google. O Volute recebe uma chave de acesso, guarda-a nas Chaves do iOS no seu dispositivo e troca os dados do calendário diretamente entre o dispositivo e o Google. Nenhuma cópia chega a nós. Você pode desconectar nas configurações do Volute ou revogar o acesso em <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>O uso e a transferência, pelo Volute, das informações recebidas das APIs do Google obedecem à <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de uso limitado. Os dados do Google são usados apenas para mostrar e editar o seu calendário no app; não são transferidos a ninguém, não são usados para publicidade e não são lidos por pessoas.</p>
+
+  <h2>Relatórios de falhas e diagnóstico</h2>
+  <p>O iOS pode entregar ao app relatórios de falhas e travamentos (MetricKit da Apple). O Volute os guarda no seu dispositivo, em Configurações › Privacidade. Eles só chegam a nós se você decidir compartilhá-los.</p>
+
+  <h2>O que não fazemos</h2>
+  <ul>
+    <li>Sem conta, sem cadastro, sem servidor do desenvolvedor.</li>
+    <li>Sem ferramentas de análise, publicidade ou rastreamento, e sem rastreamento entre apps ou sites.</li>
+    <li>Não vendemos nem compartilhamos dados pessoais.</li>
+  </ul>
+
+  <h2>Crianças</h2>
+  <p>O Volute é adequado para todas as idades e não coleta dados de ninguém, inclusive de crianças.</p>
+
+  <h2>Seus direitos e a exclusão dos dados</h2>
+  <p>Como não temos dados sobre você, não há nada que possamos entregar ou apagar. O controle é seu: apague o app para remover os dados do dispositivo; remova os dados sincronizados nos Ajustes do iOS › [seu nome] › iCloud › Gerenciar Armazenamento da Conta › Volute; desconecte o Google nas configurações do Volute. Dependendo de onde você mora (por exemplo, o RGPD na UE ou a LGPD no Brasil), você tem direito de acesso, correção, exclusão e reclamação a uma autoridade de controle; escreva para nós com qualquer dúvida.</p>
+
+  <h2>Alterações</h2>
+  <p>Se esta política mudar, a nova versão será publicada nesta página com uma nova data.</p>
+</article>
+
+<article data-l="ru" lang="ru">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Политика конфиденциальности</h1>
+  <div class="meta">Действует с 15 декабря 2026 г.</div>
+
+  <div class="summary"><p><b>Коротко:</b> в Volute нет учётных записей, сервера, рекламы, аналитики и слежки. Ваш календарь остаётся на устройстве. Если включить iCloud, он синхронизируется через вашу собственную закрытую базу данных iCloud, которую мы не можем прочитать. Разработчик никогда не получает ваши данные.</p></div>
+
+  <h2>Кто отвечает</h2>
+  <p>Volute создаёт Utku Çıkmaz, Гамбург, Германия, <a data-email href="#">utkucikmaz@gmail.com</a> («мы»).</p>
+
+  <h2>Данные на вашем устройстве</h2>
+  <p>События, моменты жизни, настройки и рабочие часы, которые вы вводите, хранятся только на вашем устройстве, в закрытом хранилище приложения. То же относится к данным, которыми приложение делится со своими виджетами.</p>
+
+  <h2>Синхронизация iCloud (по желанию)</h2>
+  <p>Если включить синхронизацию, события хранятся в <b>закрытой базе данных</b> вашей учётной записи iCloud через CloudKit от Apple, а некоторые настройки — в хранилище «ключ — значение» iCloud. Эти данные принадлежат вашей учётной записи Apple; мы не видим их и не имеем к ним доступа. Действует политика Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Данные о здоровье, фото и контакты никогда не синхронизируются.</p>
+
+  <h2>Разрешения, которые вы можете дать</h2>
+  <p>Каждое разрешение необязательно. Volute работает и без них.</p>
+  <ul>
+    <li><b>Календари и Напоминания:</b> чтобы показывать события и напоминания на спирали и сохранять ваши изменения. Чтение и запись происходят на устройстве средствами Apple.</li>
+    <li><b>Контакты:</b> только имена и дни рождения, чтобы показывать дни рождения. Они остаются на устройстве.</li>
+    <li><b>Apple Здоровье:</b> только чтение, сон и тренировки (с энергией и дистанцией), чтобы рисовать их на спирали. Volute никогда не пишет в «Здоровье», никуда не отправляет данные о здоровье, не синхронизирует их с iCloud, не включает их в резервные копии устройства и создаваемые вами файлы копий и экспорта и никогда не использует их для рекламы или маркетинга.</li>
+    <li><b>Геопозиция (при использовании приложения):</b> чтобы рассчитать день и ночь, восход и закат и погоду там, где вы находитесь. Используется по вашему запросу, не в фоне.</li>
+    <li><b>Фото:</b> чтобы показать фото того дня, который вы смотрите. Они читаются на устройстве и никуда не загружаются.</li>
+    <li><b>Уведомления:</b> для напоминаний и плана дня. Они планируются на устройстве; никакой сервер их не отправляет.</li>
+  </ul>
+
+  <h2>Погода</h2>
+  <p>Погоду предоставляет Apple Weather (WeatherKit), который получает вашу геопозицию для ответа; действует политика Apple. Если Apple Weather недоступен, Volute обращается к <a href="https://open-meteo.com/">Open-Meteo</a>, который получает только координаты, округлённые примерно до 1 км, без идентификатора. Погода запрашивается и для места события, которое вы редактируете, и для событий ближайших пяти дней, если они далеко от вас, с тем же округлением и без указания, что это за событие. Если погода выключена, ничего не запрашивается.</p>
+
+  <h2>Карты, ссылки на календари и поддержка</h2>
+  <p>Поиск мест и время в пути предоставляют Карты Apple, которые получают введённый текст либо начало и конец маршрута; действует политика Apple. Если вы подписываетесь на календарь по ссылке, Volute загружает его прямо с этого адреса. Если вы решите поддержать Volute, платёж проводит App Store от Apple; мы никогда не видим ваших платёжных данных.</p>
+
+  <h2>Google Календарь (по желанию)</h2>
+  <p>Если подключить Google Календарь, вы входите напрямую в Google. Volute получает ключ доступа, хранит его в Связке ключей iOS на устройстве и обменивается данными календаря напрямую между устройством и Google. К нам копия не попадает. Отключить можно в настройках Volute или отозвать доступ на <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Использование и передача Volute информации, полученной через API Google, соответствуют <a href="https://developers.google.com/terms/api-services-user-data-policy">политике Google в отношении пользовательских данных в сервисах API</a>, включая требования ограниченного использования. Данные Google служат только для показа и правки календаря в приложении; они никому не передаются, не используются для рекламы и не читаются людьми.</p>
+
+  <h2>Отчёты о сбоях и диагностика</h2>
+  <p>iOS может передавать приложению отчёты о сбоях и зависаниях (Apple MetricKit). Volute хранит их на устройстве, в разделе Настройки › Конфиденциальность. Мы получаем их, только если вы сами решите ими поделиться.</p>
+
+  <h2>Чего мы не делаем</h2>
+  <ul>
+    <li>Никаких учётных записей, регистрации и сервера разработчика.</li>
+    <li>Никаких средств аналитики, рекламы или слежки и никакого отслеживания между приложениями и сайтами.</li>
+    <li>Мы не продаём и не передаём личные данные.</li>
+  </ul>
+
+  <h2>Дети</h2>
+  <p>Volute подходит для любого возраста и ни у кого не собирает данные, в том числе у детей.</p>
+
+  <h2>Ваши права и удаление данных</h2>
+  <p>У нас нет данных о вас, поэтому нам нечего передать или удалить. Всё в ваших руках: удалите приложение, чтобы стереть его данные с устройства; удалите синхронизированные данные в Настройках iOS › [ваше имя] › iCloud › Управление хранилищем › Volute; отключите Google в настройках Volute. В зависимости от места проживания (например, GDPR в ЕС) у вас есть право на доступ, исправление, удаление и жалобу в надзорный орган; пишите нам с любыми вопросами.</p>
+
+  <h2>Изменения</h2>
+  <p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+</article>
+
+<article data-l="sv" lang="sv">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>Integritetspolicy</h1>
+  <div class="meta">Gäller från 15 december 2026</div>
+
+  <div class="summary"><p><b>I korthet:</b> Volute har inget konto, ingen server, ingen reklam, ingen analys och ingen spårning. Din kalender stannar på din enhet. Om du slår på iCloud synkas den via din egen privata iCloud-databas, som vi inte kan läsa. Utvecklaren får aldrig dina data.</p></div>
+
+  <h2>Vem som ansvarar</h2>
+  <p>Volute görs av Utku Çıkmaz, Hamburg, Tyskland, <a data-email href="#">utkucikmaz@gmail.com</a> (”vi”).</p>
+
+  <h2>Data på din enhet</h2>
+  <p>Händelser, livsögonblick, inställningar och arbetstider som du anger sparas bara på din enhet, i appens privata lagring. Detsamma gäller de data appen delar med sina widgetar.</p>
+
+  <h2>iCloud-synk (valfritt)</h2>
+  <p>Om du slår på synken sparas dina händelser i den <b>privata databasen</b> i ditt eget iCloud-konto via Apples CloudKit, och några inställningar i iClouds nyckelvärdeslagring. Dessa data tillhör ditt Apple-konto; vi kan varken se eller komma åt dem. Apples integritetspolicy gäller: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>. Hälsodata, bilder och kontakter synkas aldrig.</p>
+
+  <h2>Behörigheter du kan ge</h2>
+  <p>Alla behörigheter är valfria. Volute fungerar utan dem.</p>
+  <ul>
+    <li><b>Kalendrar och Påminnelser:</b> för att visa dina händelser och påminnelser på spiralen och spara ändringar du gör. Läses och skrivs på enheten via Apples system.</li>
+    <li><b>Kontakter:</b> bara namn och födelsedagar, för att visa födelsedagar. De stannar på din enhet.</li>
+    <li><b>Apple Health (Hälsa):</b> endast läsning, sömn och träningspass (med energi och distans), för att rita dem på spiralen. Volute skriver aldrig i Hälsa, skickar aldrig hälsodata någonstans, synkar dem inte med iCloud, håller dem utanför enhetens säkerhetskopior och de kopior och exportfiler du skapar, och använder dem aldrig för reklam eller marknadsföring.</li>
+    <li><b>Plats (när appen används):</b> för att beräkna dag och natt, soluppgång och solnedgång och vädret där du är. Används när du ber om det, inte i bakgrunden.</li>
+    <li><b>Bilder:</b> för att visa bilderna från dagen du tittar på. De läses på enheten och laddas aldrig upp.</li>
+    <li><b>Notiser:</b> för påminnelser och dagens plan. De schemaläggs på din enhet; ingen server skickar dem.</li>
+  </ul>
+
+  <h2>Väder</h2>
+  <p>Vädret kommer från Apple Weather (WeatherKit), som får din plats för att kunna svara; Apples integritetspolicy gäller. Om Apple Weather inte är tillgängligt frågar Volute <a href="https://open-meteo.com/">Open-Meteo</a>, som bara får koordinater avrundade till ungefär 1 km och ingen identifierare. Vädret hämtas också för platsen för en händelse du redigerar och för dina händelser de närmaste fem dagarna om de är långt från dig, avrundat på samma sätt och utan att säga vilken händelse det är. När vädret är avstängt hämtas ingenting.</p>
+
+  <h2>Kartor, kalenderlänkar och stöd</h2>
+  <p>Platssökning och restid kommer från Apple Kartor, som får texten du skriver eller start och mål; Apples integritetspolicy gäller. Om du prenumererar på en kalenderlänk hämtar Volute den direkt från den adressen. Om du väljer att stödja Volute hanteras betalningen av Apples App Store; vi ser aldrig dina betalningsuppgifter.</p>
+
+  <h2>Google Kalender (valfritt)</h2>
+  <p>Om du ansluter Google Kalender loggar du in direkt hos Google. Volute får en åtkomstnyckel, sparar den i iOS-nyckelringen på enheten och utbyter kalenderdata direkt mellan enheten och Google. Vi får ingen kopia. Du kan koppla från i Volutes inställningar eller återkalla åtkomsten på <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a>.</p>
+  <p>Volutes användning och överföring av information från Googles API:er följer <a href="https://developers.google.com/terms/api-services-user-data-policy">Googles policy för användardata i API-tjänster</a>, inklusive kraven på begränsad användning. Google-data används bara för att visa och redigera din kalender i appen; de överförs inte till någon, används inte för reklam och läses inte av människor.</p>
+
+  <h2>Krasch- och diagnosrapporter</h2>
+  <p>iOS kan ge appen rapporter om krascher och låsningar (Apple MetricKit). Volute sparar dem på enheten, under Inställningar › Integritet. Vi får dem bara om du själv väljer att dela dem.</p>
+
+  <h2>Det här gör vi inte</h2>
+  <ul>
+    <li>Inget konto, ingen registrering, ingen utvecklarserver.</li>
+    <li>Inga verktyg för analys, reklam eller spårning, och ingen spårning mellan appar eller webbplatser.</li>
+    <li>Vi säljer eller delar inte personuppgifter.</li>
+  </ul>
+
+  <h2>Barn</h2>
+  <p>Volute passar alla åldrar och samlar inte in data från någon, inte heller barn.</p>
+
+  <h2>Dina rättigheter och radering av data</h2>
+  <p>Eftersom vi inte har några data om dig finns det inget för oss att lämna ut eller radera. Du har kontrollen: radera appen för att ta bort dess data från enheten; ta bort synkade data i iOS-inställningar › [ditt namn] › iCloud › Hantera kontolagring › Volute; koppla från Google i Volutes inställningar. Beroende på var du bor (till exempel GDPR i EU) har du rätt till insyn, rättelse, radering och att klaga hos en tillsynsmyndighet; kontakta oss om du har frågor.</p>
+
+  <h2>Ändringar</h2>
+  <p>Om policyn ändras publiceras den nya versionen på den här sidan med ett nytt datum.</p>
+</article>
+
+<article data-l="th" lang="th">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>นโยบายความเป็นส่วนตัว</h1>
+  <div class="meta">มีผลตั้งแต่ 15 ธันวาคม 2026</div>
+
+  <div class="summary"><p><b>สรุปสั้น ๆ:</b> Volute ไม่มีบัญชี ไม่มีเซิร์ฟเวอร์ ไม่มีโฆษณา ไม่มีการวิเคราะห์ และไม่มีการติดตาม ปฏิทินของคุณอยู่ในอุปกรณ์ของคุณ หากเปิด iCloud ข้อมูลจะซิงค์ผ่านฐานข้อมูลส่วนตัวใน iCloud ของคุณเอง ซึ่งเราอ่านไม่ได้ ผู้พัฒนาไม่เคยได้รับข้อมูลของคุณ</p></div>
+
+  <h2>ผู้รับผิดชอบ</h2>
+  <p>Volute พัฒนาโดย Utku Çıkmaz เมืองฮัมบูร์ก ประเทศเยอรมนี <a data-email href="#">utkucikmaz@gmail.com</a> (“เรา”)</p>
+
+  <h2>ข้อมูลที่เก็บในอุปกรณ์ของคุณ</h2>
+  <p>กิจกรรม ช่วงเวลาสำคัญในชีวิต การตั้งค่า และเวลาทำงานที่คุณใส่จะเก็บไว้ในอุปกรณ์ของคุณเท่านั้น ในพื้นที่ส่วนตัวของแอป ข้อมูลที่แอปแชร์กับวิดเจ็ตก็เช่นกัน</p>
+
+  <h2>การซิงค์ iCloud (ไม่บังคับ)</h2>
+  <p>หากเปิดการซิงค์ กิจกรรมจะเก็บใน<b>ฐานข้อมูลส่วนตัว</b>ของบัญชี iCloud ของคุณเองผ่าน CloudKit ของ Apple และการตั้งค่าบางส่วนเก็บในที่เก็บข้อมูลแบบคีย์-ค่าของ iCloud ข้อมูลนี้เป็นของบัญชี Apple ของคุณ เราไม่สามารถดูหรือเข้าถึงได้ ใช้นโยบายความเป็นส่วนตัวของ Apple: <a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a> ข้อมูลสุขภาพ รูปภาพ และรายชื่อจะไม่ถูกซิงค์</p>
+
+  <h2>สิทธิ์ที่คุณอนุญาตได้</h2>
+  <p>ทุกสิทธิ์เป็นทางเลือก Volute ใช้งานได้โดยไม่ต้องมีสิทธิ์ใดเลย</p>
+  <ul>
+    <li><b>ปฏิทินและเตือนความจำ:</b> เพื่อแสดงกิจกรรมและการเตือนบนเกลียว และบันทึกการเปลี่ยนแปลงของคุณ อ่านและเขียนในอุปกรณ์ผ่านระบบของ Apple</li>
+    <li><b>รายชื่อ:</b> เฉพาะชื่อและวันเกิด เพื่อแสดงวันเกิด ข้อมูลอยู่ในอุปกรณ์ของคุณ</li>
+    <li><b>Apple สุขภาพ:</b> อ่านอย่างเดียว การนอนหลับและการออกกำลังกาย (พร้อมพลังงานและระยะทาง) เพื่อวาดบนเกลียว Volute ไม่เขียนลงในแอปสุขภาพ ไม่ส่งข้อมูลสุขภาพไปที่ใด ไม่ซิงค์กับ iCloud ไม่รวมไว้ในข้อมูลสำรองของอุปกรณ์หรือไฟล์สำรองและไฟล์ส่งออกที่คุณสร้าง และไม่ใช้เพื่อการโฆษณาหรือการตลาด</li>
+    <li><b>ตำแหน่งที่ตั้ง (ขณะใช้แอป):</b> เพื่อคำนวณกลางวันกลางคืน พระอาทิตย์ขึ้นและตก และสภาพอากาศในที่ที่คุณอยู่ ใช้เมื่อคุณขอเท่านั้น ไม่ใช้ในเบื้องหลัง</li>
+    <li><b>รูปภาพ:</b> เพื่อแสดงรูปภาพของวันที่คุณกำลังดู อ่านในอุปกรณ์และไม่เคยอัปโหลด</li>
+    <li><b>การแจ้งเตือน:</b> สำหรับการเตือนและแผนของวัน ตั้งเวลาไว้ในอุปกรณ์ของคุณ ไม่มีเซิร์ฟเวอร์ส่ง</li>
+  </ul>
+
+  <h2>สภาพอากาศ</h2>
+  <p>สภาพอากาศมาจาก Apple Weather (WeatherKit) ซึ่งได้รับตำแหน่งของคุณเพื่อตอบคำขอ ใช้นโยบายความเป็นส่วนตัวของ Apple หาก Apple Weather ใช้ไม่ได้ Volute จะสอบถาม <a href="https://open-meteo.com/">Open-Meteo</a> ซึ่งได้รับเพียงพิกัดที่ปัดเศษประมาณ 1 กม. โดยไม่มีตัวระบุ นอกจากนี้ยังขอสภาพอากาศของสถานที่ในกิจกรรมที่คุณกำลังแก้ไข และของกิจกรรมในห้าวันข้างหน้าหากอยู่ไกลจากคุณ โดยปัดเศษแบบเดียวกันและไม่บอกว่าเป็นกิจกรรมใด เมื่อปิดสภาพอากาศจะไม่มีการขอข้อมูลใด ๆ</p>
+
+  <h2>แผนที่ ลิงก์ปฏิทิน และการสนับสนุน</h2>
+  <p>การค้นหาสถานที่และเวลาเดินทางมาจากแผนที่ของ Apple ซึ่งได้รับข้อความที่คุณพิมพ์ หรือจุดเริ่มต้นและปลายทาง ใช้นโยบายความเป็นส่วนตัวของ Apple หากสมัครรับลิงก์ปฏิทิน Volute จะดาวน์โหลดจากที่อยู่นั้นโดยตรง หากคุณเลือกสนับสนุน Volute การชำระเงินดำเนินการโดย App Store ของ Apple เราไม่เคยเห็นข้อมูลการชำระเงินของคุณ</p>
+
+  <h2>Google ปฏิทิน (ไม่บังคับ)</h2>
+  <p>หากเชื่อมต่อ Google ปฏิทิน คุณจะลงชื่อเข้าใช้กับ Google โดยตรง Volute ได้รับคีย์เข้าถึง เก็บไว้ในพวงกุญแจของ iOS ในอุปกรณ์ และแลกเปลี่ยนข้อมูลปฏิทินโดยตรงระหว่างอุปกรณ์กับ Google เราไม่ได้รับสำเนาใด ๆ คุณยกเลิกการเชื่อมต่อได้ในการตั้งค่าของ Volute หรือเพิกถอนสิทธิ์ที่ <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a></p>
+  <p>การใช้และการถ่ายโอนข้อมูลที่ Volute ได้รับจาก API ของ Google เป็นไปตาม<a href="https://developers.google.com/terms/api-services-user-data-policy">นโยบายข้อมูลผู้ใช้ของบริการ Google API</a> รวมถึงข้อกำหนดการใช้งานแบบจำกัด ข้อมูลจาก Google ใช้เพื่อแสดงและแก้ไขปฏิทินของคุณในแอปเท่านั้น ไม่ถ่ายโอนให้ใคร ไม่ใช้เพื่อการโฆษณา และไม่มีบุคคลใดอ่าน</p>
+
+  <h2>รายงานข้อขัดข้องและการวินิจฉัย</h2>
+  <p>iOS อาจส่งรายงานการขัดข้องและการค้างให้แอป (Apple MetricKit) Volute เก็บไว้ในอุปกรณ์ของคุณที่ การตั้งค่า › ความเป็นส่วนตัว รายงานจะถึงเราก็ต่อเมื่อคุณเลือกแชร์เองเท่านั้น</p>
+
+  <h2>สิ่งที่เราไม่ทำ</h2>
+  <ul>
+    <li>ไม่มีบัญชี ไม่มีการสมัคร ไม่มีเซิร์ฟเวอร์ของผู้พัฒนา</li>
+    <li>ไม่มีเครื่องมือวิเคราะห์ โฆษณา หรือติดตาม และไม่มีการติดตามข้ามแอปหรือเว็บไซต์</li>
+    <li>เราไม่ขายหรือแชร์ข้อมูลส่วนบุคคล</li>
+  </ul>
+
+  <h2>เด็ก</h2>
+  <p>Volute เหมาะสำหรับทุกวัยและไม่เก็บข้อมูลจากใคร รวมถึงเด็ก</p>
+
+  <h2>สิทธิ์ของคุณและการลบข้อมูล</h2>
+  <p>เนื่องจากเราไม่มีข้อมูลเกี่ยวกับคุณ จึงไม่มีสิ่งใดให้เราส่งมอบหรือลบ คุณเป็นผู้ควบคุม: ลบแอปเพื่อลบข้อมูลออกจากอุปกรณ์ ลบข้อมูลที่ซิงค์ในการตั้งค่า iOS › [ชื่อของคุณ] › iCloud › จัดการพื้นที่จัดเก็บข้อมูลบัญชี › Volute และยกเลิกการเชื่อมต่อ Google ในการตั้งค่าของ Volute คุณอาจมีสิทธิ์เข้าถึง แก้ไข ลบ และร้องเรียนต่อหน่วยงานกำกับดูแล ทั้งนี้ขึ้นอยู่กับที่ที่คุณอยู่ (เช่น GDPR ในสหภาพยุโรป) ติดต่อเราได้หากมีคำถาม</p>
+
+  <h2>การเปลี่ยนแปลง</h2>
+  <p>หากนโยบายนี้เปลี่ยนแปลง เราจะเผยแพร่ฉบับใหม่ในหน้านี้พร้อมวันที่ใหม่</p>
+</article>
+
+<article data-l="zh-Hans" lang="zh-Hans">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>隐私政策</h1>
+  <div class="meta">自 2026 年 12 月 15 日起生效</div>
+
+  <div class="summary"><p><b>简而言之：</b>Volute 没有账户、服务器、广告、分析或跟踪。你的日历保留在你的设备上。如果你开启 iCloud，它会通过你自己的 iCloud 私有数据库同步，我们无法读取。开发者永远不会收到你的数据。</p></div>
+
+  <h2>谁负责</h2>
+  <p>Volute 由 Utku Çıkmaz 开发，地址：德国汉堡，<a data-email href="#">utkucikmaz@gmail.com</a>（“我们”）。</p>
+
+  <h2>存储在你设备上的数据</h2>
+  <p>你输入的日程、人生时刻、设置和工作时间只存储在你的设备上，位于 App 的私有存储空间内。App 与其小组件共享的数据也是如此。</p>
+
+  <h2>iCloud 同步（可选）</h2>
+  <p>如果开启同步，你的日程会通过 Apple 的 CloudKit 存储在你自己 iCloud 账户的<b>私有数据库</b>中，少量设置存储在 iCloud 键值存储中。这些数据属于你的 Apple 账户；我们无法查看或访问。适用 Apple 的隐私政策：<a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>。健康数据、照片和通讯录绝不会同步。</p>
+
+  <h2>你可以授予的权限</h2>
+  <p>每项权限都是可选的。没有任何权限也能使用 Volute。</p>
+  <ul>
+    <li><b>日历和提醒事项：</b>在螺旋上显示你的日程和提醒，并保存你所做的更改。通过 Apple 的系统在你的设备上读写。</li>
+    <li><b>通讯录：</b>仅姓名和生日，用于显示生日。保留在你的设备上。</li>
+    <li><b>苹果健康：</b>仅读取睡眠和体能训练（及其能量和距离），用于绘制在螺旋上。Volute 从不写入“健康”，从不将健康数据发送到任何地方，不与 iCloud 同步，也不会将其包含在设备备份以及你创建的备份和导出文件中，并且绝不用于广告或营销。</li>
+    <li><b>位置（使用 App 期间）：</b>用于计算你所在地的昼夜、日出日落和天气。仅在你需要时使用，不在后台使用。</li>
+    <li><b>照片：</b>显示你正在查看的那一天的照片。在设备上读取，绝不上传。</li>
+    <li><b>通知：</b>用于提醒和当日计划。在你的设备上安排，没有服务器发送。</li>
+  </ul>
+
+  <h2>天气</h2>
+  <p>天气来自 Apple Weather（WeatherKit），它会接收你的位置以作出响应；适用 Apple 的隐私政策。如果 Apple Weather 不可用，Volute 会改为查询 <a href="https://open-meteo.com/">Open-Meteo</a>，后者只会收到约 1 公里精度的坐标，不含任何标识符。对于你正在编辑的日程的地点，以及未来五天内距离你较远的日程，也会以相同精度查询天气，且不会说明是什么日程。关闭天气后，不会发出任何请求。</p>
+
+  <h2>地图、日历链接与支持</h2>
+  <p>地点搜索和路程时间来自 Apple 地图，它会接收你输入的文字或起点和终点；适用 Apple 的隐私政策。如果你订阅日历链接，Volute 会直接从该地址下载。如果你选择支持 Volute，付款由 Apple 的 App Store 处理；我们永远看不到你的付款信息。</p>
+
+  <h2>Google 日历（可选）</h2>
+  <p>如果你连接 Google 日历，将直接登录 Google。Volute 会收到访问密钥，将其保存在你设备的 iOS 钥匙串中，并在你的设备与 Google 之间直接交换日历数据。我们不会得到任何副本。你可以在 Volute 的设置中断开连接，或在 <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a> 撤销访问权限。</p>
+  <p>Volute 对从 Google API 获取的信息的使用和传输遵守<a href="https://developers.google.com/terms/api-services-user-data-policy">《Google API 服务用户数据政策》</a>，包括“有限使用”要求。Google 数据仅用于在 App 中显示和编辑你的日历；不会传输给任何人，不用于广告，也不会被人工阅读。</p>
+
+  <h2>崩溃与诊断报告</h2>
+  <p>iOS 可能会将崩溃和卡顿报告交给 App（Apple MetricKit）。Volute 将其保存在你的设备上，位于设置 › 隐私。只有你自己选择共享时，我们才会收到。</p>
+
+  <h2>我们不做的事</h2>
+  <ul>
+    <li>没有账户，没有注册，没有开发者服务器。</li>
+    <li>没有分析、广告或跟踪工具，也不跨 App 或网站跟踪。</li>
+    <li>我们不出售或共享个人数据。</li>
+  </ul>
+
+  <h2>儿童</h2>
+  <p>Volute 适合所有年龄段，不收集任何人的数据，包括儿童。</p>
+
+  <h2>你的权利与数据删除</h2>
+  <p>由于我们没有关于你的数据，因此没有可以提供或删除的内容。控制权在你手中：删除 App 即可从设备上移除其数据；在 iOS 设置 › [你的姓名] › iCloud › 管理账户储存空间 › Volute 中移除已同步的数据；在 Volute 的设置中断开 Google。根据你的居住地（例如欧盟的 GDPR），你享有访问、更正、删除以及向监管机构投诉的权利；如有任何问题请联系我们。</p>
+
+  <h2>变更</h2>
+  <p>如果本政策有变更，新版本将以新日期发布在本页面。</p>
+</article>
+
+<article data-l="zh-Hant" lang="zh-Hant">
+  <div class="eyebrow">Volute: Time Spiral</div>
+  <h1>隱私權政策</h1>
+  <div class="meta">自 2026 年 12 月 15 日起生效</div>
+
+  <div class="summary"><p><b>簡而言之：</b>Volute 沒有帳號、伺服器、廣告、分析或追蹤。你的行事曆留在你的裝置上。如果你開啟 iCloud，它會透過你自己的 iCloud 私人資料庫同步，我們無法讀取。開發者永遠不會收到你的資料。</p></div>
+
+  <h2>誰負責</h2>
+  <p>Volute 由 Utku Çıkmaz 開發，地址：德國漢堡，<a data-email href="#">utkucikmaz@gmail.com</a>（「我們」）。</p>
+
+  <h2>儲存在你裝置上的資料</h2>
+  <p>你輸入的行程、人生時刻、設定和工作時間只儲存在你的裝置上，位於 App 的私人儲存空間內。App 與其小工具共享的資料也是如此。</p>
+
+  <h2>iCloud 同步（選用）</h2>
+  <p>如果開啟同步，你的行程會透過 Apple 的 CloudKit 儲存在你自己 iCloud 帳號的<b>私人資料庫</b>中，少量設定儲存在 iCloud 鍵值儲存空間。這些資料屬於你的 Apple 帳號；我們無法檢視或存取。適用 Apple 的隱私權政策：<a href="https://www.apple.com/legal/privacy/"><bdi>apple.com/legal/privacy</bdi></a>。健康資料、照片和聯絡資訊絕不會同步。</p>
+
+  <h2>你可以授予的權限</h2>
+  <p>每項權限都是選用的。沒有任何權限也能使用 Volute。</p>
+  <ul>
+    <li><b>行事曆和提醒事項：</b>在螺旋上顯示你的行程和提醒，並儲存你所做的更動。透過 Apple 的系統在你的裝置上讀寫。</li>
+    <li><b>聯絡資訊：</b>僅姓名和生日，用於顯示生日。保留在你的裝置上。</li>
+    <li><b>Apple 健康：</b>僅讀取睡眠和體能訓練（及其能量和距離），用於繪製在螺旋上。Volute 從不寫入「健康」，從不將健康資料傳送到任何地方，不與 iCloud 同步，也不會將其包含在裝置備份以及你建立的備份和輸出檔案中，並且絕不用於廣告或行銷。</li>
+    <li><b>位置（使用 App 期間）：</b>用於計算你所在地的晝夜、日出日落和天氣。僅在你需要時使用，不在背景使用。</li>
+    <li><b>照片：</b>顯示你正在檢視的那一天的照片。在裝置上讀取，絕不上傳。</li>
+    <li><b>通知：</b>用於提醒和當日計畫。在你的裝置上排程，沒有伺服器傳送。</li>
+  </ul>
+
+  <h2>天氣</h2>
+  <p>天氣來自 Apple Weather（WeatherKit），它會接收你的位置以作出回應；適用 Apple 的隱私權政策。如果 Apple Weather 無法使用，Volute 會改為查詢 <a href="https://open-meteo.com/">Open-Meteo</a>，後者只會收到約 1 公里精度的座標，不含任何識別碼。對於你正在編輯的行程的地點，以及未來五天內距離你較遠的行程，也會以相同精度查詢天氣，且不會說明是什麼行程。關閉天氣後，不會發出任何要求。</p>
+
+  <h2>地圖、行事曆連結與支持</h2>
+  <p>地點搜尋和路程時間來自 Apple 地圖，它會接收你輸入的文字或起點和終點；適用 Apple 的隱私權政策。如果你訂閱行事曆連結，Volute 會直接從該網址下載。如果你選擇支持 Volute，付款由 Apple 的 App Store 處理；我們永遠看不到你的付款資訊。</p>
+
+  <h2>Google 日曆（選用）</h2>
+  <p>如果你連接 Google 日曆，將直接登入 Google。Volute 會收到存取金鑰，將其保存在你裝置的 iOS 鑰匙圈中，並在你的裝置與 Google 之間直接交換行事曆資料。我們不會得到任何副本。你可以在 Volute 的設定中中斷連線，或在 <a href="https://myaccount.google.com/permissions"><bdi>myaccount.google.com/permissions</bdi></a> 撤銷存取權限。</p>
+  <p>Volute 對從 Google API 取得的資訊的使用和傳輸遵守<a href="https://developers.google.com/terms/api-services-user-data-policy">《Google API 服務使用者資料政策》</a>，包括「有限使用」要求。Google 資料僅用於在 App 中顯示和編輯你的行事曆；不會傳輸給任何人，不用於廣告，也不會由人閱讀。</p>
+
+  <h2>當機與診斷報告</h2>
+  <p>iOS 可能會將當機和停滯報告交給 App（Apple MetricKit）。Volute 將其保存在你的裝置上，位於設定 › 隱私。只有你自己選擇分享時，我們才會收到。</p>
+
+  <h2>我們不做的事</h2>
+  <ul>
+    <li>沒有帳號，沒有註冊，沒有開發者伺服器。</li>
+    <li>沒有分析、廣告或追蹤工具，也不跨 App 或網站追蹤。</li>
+    <li>我們不販售或分享個人資料。</li>
+  </ul>
+
+  <h2>兒童</h2>
+  <p>Volute 適合所有年齡層，不收集任何人的資料，包括兒童。</p>
+
+  <h2>你的權利與資料刪除</h2>
+  <p>由於我們沒有關於你的資料，因此沒有可以提供或刪除的內容。控制權在你手中：刪除 App 即可從裝置上移除其資料；在 iOS 設定 › [你的姓名] › iCloud › 管理帳號儲存空間 › Volute 中移除已同步的資料；在 Volute 的設定中中斷 Google 連線。根據你的居住地（例如歐盟的 GDPR），你享有存取、更正、刪除以及向監管機關申訴的權利；如有任何問題請聯絡我們。</p>
+
+  <h2>變更</h2>
+  <p>如果本政策有變更，新版本將以新日期發布在本頁面。</p>
+</article>
+
 </main>
-<footer><div class="wrap"><span>© 2026 Utku Çıkmaz</span><a href="./">Volute</a><a href="support.html"><span data-l="tr">Destek</span><span data-l="en">Support</span><span data-l="de">Hilfe</span><span data-l="ja">サポート</span><span data-l="fr">Assistance</span></a></div></footer>
+<footer><div class="wrap"><span>© 2026 Utku Çıkmaz</span><a href="./">Volute</a><a href="support.html"><span data-l="en" lang="en">Support</span><span data-l="tr" lang="tr">Destek</span><span data-l="de" lang="de">Hilfe</span><span data-l="ja" lang="ja">サポート</span><span data-l="fr" lang="fr">Assistance</span><span data-l="ar" lang="ar">الدعم</span><span data-l="ca" lang="ca">Assistència</span><span data-l="da" lang="da">Support</span><span data-l="es" lang="es">Ayuda</span><span data-l="he" lang="he">תמיכה</span><span data-l="id" lang="id">Dukungan</span><span data-l="it" lang="it">Assistenza</span><span data-l="ko" lang="ko">지원</span><span data-l="nb" lang="nb">Støtte</span><span data-l="nl" lang="nl">Ondersteuning</span><span data-l="pl" lang="pl">Pomoc</span><span data-l="pt" lang="pt">Suporte</span><span data-l="ru" lang="ru">Поддержка</span><span data-l="sv" lang="sv">Support</span><span data-l="th" lang="th">ความช่วยเหลือ</span><span data-l="zh-Hans" lang="zh-Hans">支持</span><span data-l="zh-Hant" lang="zh-Hant">支援</span></a></div></footer>
 <script src="site.js"></script>
 </body>
 </html>
